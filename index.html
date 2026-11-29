@@ -28,7 +28,7 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0}h2{font-size:26px;ma
 .cell small{display:block;color:var(--mut);font-size:13px}.cell .num{font-size:20px;white-space:nowrap}
 .win{color:#0b2a17;background:var(--ok)}.win small{color:#0b2a17}
 .tabs{display:flex;gap:2px;overflow-x:auto}
-.tabs button{flex:none;background:none;color:var(--mut);border:0;border-bottom:3px solid transparent;padding:10px 14px;font:700 15px Barlow;cursor:pointer;min-height:44px;white-space:nowrap}
+.tabs button{flex:none;background:none;color:var(--mut);border:0;border-bottom:3px solid transparent;padding:10px 14px;font:700 15px Barlow,system-ui,-apple-system,Roboto,sans-serif;cursor:pointer;min-height:44px;white-space:nowrap}
 .tabs button.on{color:var(--ink);border-color:var(--acc)}
 .badgeN{background:var(--acc);color:#222;border-radius:9px;padding:0 7px;font-size:12px;margin-left:4px}
 main{padding:20px max(3vw,14px) 70px;max-width:1240px;margin:auto}
@@ -39,10 +39,10 @@ main{padding:20px max(3vw,14px) 70px;max-width:1240px;margin:auto}
 .pl{display:flex;gap:12px;align-items:center}
 .ovr{width:52px;height:60px;flex:none;border-radius:8px 8px 18px 18px;background:linear-gradient(160deg,#f6d465,#b8860b);color:#2b2005;display:grid;place-items:center;font:700 23px/1 Oswald;text-align:center}
 .ovr.s{background:linear-gradient(160deg,#d9dde6,#8c93a3)}.ovr.b{background:linear-gradient(160deg,#e0a46a,#8a5226)}
-.ovr span{font:700 11px Barlow;display:block}
+.ovr span{font:700 11px Barlow,system-ui,-apple-system,Roboto,sans-serif;display:block}
 .mut{color:var(--mut);font-size:14px}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px}.kv b{text-align:right;white-space:nowrap}
-button.b{font:700 15px Barlow;border:0;border-radius:10px;padding:10px 15px;min-height:44px;cursor:pointer;background:var(--blue);color:#fff}
+button.b{font:700 15px Barlow,system-ui,-apple-system,Roboto,sans-serif;border:0;border-radius:10px;padding:10px 15px;min-height:44px;cursor:pointer;background:var(--blue);color:#fff}
 button.b.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
 button.b.gold{background:var(--acc);color:#2a2000}button.b.red{background:var(--red)}button.b.ok{background:var(--ok);color:#06210f}
 button.b:disabled{opacity:.4;cursor:not-allowed}
@@ -55,7 +55,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .empty{padding:28px;text-align:center;color:var(--mut);border:2px dashed var(--line);border-radius:14px}
 .news{display:grid;gap:6px}.news div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px}
 .news b{font-family:Oswald;color:var(--mut);margin-right:8px;font-weight:500}
-select,input[type=text]{font:16px Barlow;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+select,input[type=text]{font:16px Barlow,system-ui,-apple-system,Roboto,sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
 .cal{display:grid;grid-template-columns:repeat(46,1fr);gap:2px;margin-top:6px}.cal i{height:16px;border-radius:2px;background:var(--line)}.cal i.w{background:#2fbf7166}.cal i.n{background:var(--acc)}
 table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:600}td.n,th.n{text-align:right}
 .scroll{overflow-x:auto}
@@ -96,7 +96,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:6px 8px;b
 .terms{display:grid;gap:10px}
 .term{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .term .row{gap:6px;margin-top:6px}
-.chip{font:600 14px Barlow;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:20px;padding:7px 12px;min-height:40px;cursor:pointer}
+.chip{font:600 14px Barlow,system-ui,-apple-system,Roboto,sans-serif;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:20px;padding:7px 12px;min-height:40px;cursor:pointer}
 .chip.on{background:var(--blue);border-color:var(--blue)}.chip.no{border-color:var(--red)}.chip.yes{border-color:var(--ok)}
 .st{font-size:13px;margin-left:6px}
 .modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:16px;z-index:40}.modal.on{display:grid}.modal .card{max-width:460px;width:100%}
@@ -115,7 +115,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:6px 8px;b
 .W{background:#2fbf71}.D{background:#c9ccd6}.L{background:#e5484d;color:#fff}
 .tie{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px}
 .tie .r{text-align:right;justify-content:flex-end}.tie b.win{color:var(--acc)}
-.comp{font:700 11px Barlow;padding:1px 6px;border-radius:4px;background:var(--line);white-space:nowrap}
+.comp{font:700 11px Barlow,system-ui,-apple-system,Roboto,sans-serif;padding:1px 6px;border-radius:4px;background:var(--line);white-space:nowrap}
 .comp.UCL{background:#1b2f8f}.comp.UEL{background:#c05a00}.comp.UECL{background:#0d7a4a}
 
 .lt tr.zq{border-left-style:dashed}
@@ -140,7 +140,7 @@ button.cell{border:1px solid var(--line);background:var(--card)}button.cell:hove
 @media(max-width:760px){.top{position:static}.board{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity}.board .cell{flex:0 0 auto;min-width:128px;scroll-snap-align:start}.top .mut{font-size:12px}}
 .side{position:fixed;left:0;top:0;bottom:0;width:190px;background:#0b0d13;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:2px;padding:12px 8px;z-index:6;overflow-y:auto}
 .slogo{width:56px;height:56px;border-radius:24%;margin:0 0 10px 8px;flex:none}
-.side button{position:relative;display:flex;align-items:center;gap:12px;background:none;border:0;color:var(--mut);font:600 15px Barlow;padding:10px 12px;border-radius:10px;cursor:pointer;min-height:44px;text-align:left;flex:none}
+.side button{position:relative;display:flex;align-items:center;gap:12px;background:none;border:0;color:var(--mut);font:600 15px Barlow,system-ui,-apple-system,Roboto,sans-serif;padding:10px 12px;border-radius:10px;cursor:pointer;min-height:44px;text-align:left;flex:none}
 .side button svg{flex:none}.side button:hover{background:#ffffff0a;color:var(--ink)}.side button.on{background:#f2c2301a;color:var(--acc)}.side button.on::before{content:'';position:absolute;left:-8px;top:8px;bottom:8px;width:3px;border-radius:2px;background:var(--acc)}
 .side .sb{margin-left:auto;background:var(--acc);color:#2a2000;border-radius:9px;padding:0 7px;font-size:12px;font-weight:700}.side .sb.mute{background:var(--line);color:var(--ink)}
 .wrap{margin-left:190px}
@@ -252,7 +252,7 @@ img,svg,video,canvas{max-width:100%}
 #attnP{position:fixed;top:72px;right:max(3vw,14px);width:min(360px,calc(100vw - 20px));max-height:70vh;overflow-y:auto;z-index:45;background:#151924;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:0 12px 40px #000b;animation:rise .2s ease both}
 @media(max-width:760px){#attnP{top:calc(64px + env(safe-area-inset-top));left:10px;right:10px;width:auto}}
 .fbell{position:relative;padding:0 10px!important;font-size:17px}.fbell .bdg{position:absolute;top:2px;right:2px;margin:0}
-.qjump{position:sticky;top:64px;z-index:3;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 8px;margin:0 -2px 6px;background:#0a0b10}.qjump::-webkit-scrollbar{display:none}.qjump .chip{flex:none;min-height:34px;font-size:13px}
+.qjump{position:sticky;top:64px;z-index:3;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 8px;margin:0 -2px 6px;background:#0a0b10}.qjump::-webkit-scrollbar{display:none}.qjump .chip{flex:none;min-height:34px;font-size:13px}.chd{margin-bottom:8px}.seg{display:flex;background:var(--bg2,#151826);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px;flex:none}.seg button{border:0;background:none;color:var(--mut,#9aa3b8);font:inherit;font-size:13px;font-weight:600;padding:7px 10px;border-radius:9px;cursor:pointer;white-space:nowrap}.seg button.on{background:var(--blue,#2f6bff);color:#fff}.csum{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut,#9aa3b8);margin:8px 0 6px}.csum b{color:var(--txt,#fff)}.csum .y b{color:var(--acc)}.csum .r b{color:var(--red)}.csort{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.csort::-webkit-scrollbar{display:none}.csort .chip{flex:none;min-height:30px;font-size:12.5px;padding:4px 10px}.csort>span{font-size:12px;flex:none}.clist{display:none}.cdesk{display:block}.crow{display:flex;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);align-items:flex-start}.crow:active{background:rgba(255,255,255,.03)}.cav{position:relative;flex:none;width:44px}.cov{position:absolute;right:-8px;bottom:-6px;width:26px!important;height:20px!important;font-size:12px!important;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:800}.cmain{flex:1;min-width:0}.cl1{display:flex;align-items:baseline;gap:6px;min-width:0}.cnm{font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.cpot{font-size:12px;color:var(--mut,#9aa3b8);flex:none}.cl2{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px;line-height:1.35}.cl2 svg,.cl2 img{vertical-align:-2px}.cl3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:6px;font-size:12.5px}.cw{font-weight:600}.cm{display:inline-flex;align-items:center;gap:4px;font-size:12px}.cm i{display:inline-block;width:34px;height:5px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}.cm u{display:block;height:100%}.cm b{font-size:12px;min-width:16px}.cl4{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.cl4 .tag,.cl4 .emo{font-size:11.5px;padding:2px 8px;margin:0;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}.ccard{padding:12px!important;min-width:0}.cch{display:flex;gap:8px;align-items:center}.cchm{flex:1;min-width:0}.ctl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}.ctl>div{background:rgba(255,255,255,.04);border-radius:9px;padding:6px 7px;min-width:0}.ctl small{display:block;font-size:10.5px;color:var(--mut,#9aa3b8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ctl b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ccard .form i{width:auto;min-width:28px;font-size:11px;padding:1px 4px}.mob{display:none}.lfilt{display:flex;flex-direction:column;gap:8px;margin-bottom:6px}.lfilt input{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2,#151826);color:inherit;font:inherit;font-size:16px}.lfilt select{max-width:100%}.lrow{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line);min-width:0}.lmain{flex:1;min-width:0}.lmain b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lmain .mut{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lside{flex:none;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.lside .stars{font-size:11px}.lside small{font-size:11.5px;color:var(--mut,#9aa3b8)}button,select,input,textarea{font-family:inherit}@media(max-width:700px){#achT{top:auto!important;bottom:calc(78px + env(safe-area-inset-bottom));transform:translate(-50%,30px);padding:8px 12px;max-width:92vw}#achT.on{transform:translate(-50%,0)}#achT .ai{font-size:22px}.lgt .lt th:nth-child(4),.lgt .lt td:nth-child(4),.lgt .lt th:nth-child(5),.lgt .lt td:nth-child(5),.lgt .lt th:nth-child(6),.lgt .lt td:nth-child(6){display:none}.lgt .lt td:last-child .res:nth-child(-n+2){display:none}.lgt .lt td,.lgt .lt th{padding-left:5px;padding-right:5px}.lgt .lt .club .cl{max-width:44vw}.lgt .lt .club .cl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}.scr{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-top:8px}.scr.old{opacity:.85;background:rgba(255,255,255,.02)}.scrh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;min-width:0}.scrh .tag{flex:none;font-size:11px}.scrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}.scrs>div{background:rgba(255,255,255,.04);border-radius:8px;padding:4px 6px;min-width:0}.scrs small{display:block;font-size:10.5px;color:var(--mut,#9aa3b8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.scrs b{font-size:15px}.ovi{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;height:auto!important;min-width:26px;padding:1px 5px;font-size:12px!important;border-radius:6px;vertical-align:1px}.pmeta{font-weight:500;font-size:12.5px;color:var(--mut,#9aa3b8);margin-top:2px}.pmeta svg,.pmeta img{vertical-align:-2px}@media(max-width:700px){.clist{display:block}.cdesk{display:none}.cgrid{grid-template-columns:1fr}.mob{display:inline}.dsk{display:none}.top{padding-top:6px!important;padding-bottom:6px!important}.top h1{font-size:19px!important;line-height:1.15;margin:0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top>.row.sp{flex-wrap:nowrap!important;gap:8px!important;align-items:center}.top>.row.sp>.row:first-child{min-width:0;flex:1;gap:8px!important}.top>.row.sp>.row:first-child>div{min-width:0}.top>.row.sp>.row:first-child .mut{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top>.row.sp>.row:first-child .mut svg,.top>.row.sp>.row:first-child .mut img{width:16px!important;height:auto;vertical-align:-2px}.top .agav svg{width:36px!important;height:36px!important}.top>.row.sp>.row:last-child{flex:none;gap:6px!important;flex-wrap:nowrap;width:auto!important}.top #savebtn,.top #snd{width:38px!important;height:38px!important;min-height:38px!important;border-radius:10px}.top #savebtn svg,.top #snd svg{width:18px;height:18px}.board{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1.25fr) minmax(0,.8fr) minmax(0,1fr)!important;gap:5px!important;overflow:visible!important;margin-top:8px!important}.board .cell{min-width:0!important;padding:6px 8px!important;border-radius:10px}.board .cell:first-child{display:none!important}.board .cell small{font-size:10.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}.board .cell .num{font-size:14px!important;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chd h2{font-size:20px;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.seg button{padding:7px 9px;font-size:12.5px}.chd h2 .mut{font-size:13px!important}}@media(max-width:360px){.seg button{padding:6px 7px;font-size:12px}.cm i{width:24px}}.ov{overflow-x:hidden!important;overscroll-behavior:contain;touch-action:pan-y!important}.ov>*{max-width:100%}.sheet{min-width:0;overflow-x:clip}.kv{grid-template-columns:minmax(0,auto) minmax(0,1fr)}.kv span{min-width:0}@media(max-width:700px){.kv b{white-space:normal}.card,.sheet .card{min-width:0;max-width:100%}.sheet img,.sheet svg,.sheet table{max-width:100%}}
 a.nl{color:#9db8ff;cursor:pointer;text-decoration:none;border-bottom:1px dotted #9db8ff66}a.nl:hover{color:#fff}
 .colh{cursor:pointer;position:relative;padding-right:26px;user-select:none}.colh::after{content:'';position:absolute;right:4px;top:50%;width:8px;height:8px;border-right:2px solid #9aa3b5;border-bottom:2px solid #9aa3b5;transform:translateY(-70%) rotate(45deg);transition:.2s}
 .sechide{display:none!important}.osec{position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:4;margin:0 -2px 10px}@media(min-width:761px){.osec{top:132px}}.card.cl>:not(.colh){display:none!important}.card.cl>.colh::after{transform:translateY(-30%) rotate(-45deg)}.card.cl{padding-bottom:12px}.card.cl>.colh{margin-bottom:0}.card.cl>.colh>h3,.card.cl>h3.colh{margin-bottom:0}
@@ -282,7 +282,7 @@ a.nl{color:#9db8ff;cursor:pointer;text-decoration:none;border-bottom:1px dotted 
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#f2c230;color:#2a2000;font-weight:700;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:60}#toast.on{opacity:1;transform:translate(-50%,0)}
 .startbg{position:fixed;inset:0;background:center/cover no-repeat;opacity:.09;filter:blur(1px) grayscale(.3);pointer-events:none;z-index:0}.start{position:relative;z-index:1}.hlogo{width:46px;height:46px;border-radius:24%;flex:none;box-shadow:0 0 0 1px #ffffff1a}
 .mrow{display:flex;gap:8px;align-items:flex-end;align-self:flex-start;max-width:85%}.mrow .m{max-width:none}
-input[type=number]{font:16px Barlow}
+input[type=number]{font:16px Barlow,system-ui,-apple-system,Roboto,sans-serif}
 </style>
 </head>
 <body>
@@ -933,17 +933,12 @@ XITA2:`Авеллино|AVE|Партенио|26308|#00843d|#ffffff|62
 Падова|PAD|Эуганео|18060|#ffffff|#e30613|63
 Пескара|PES|Адриатико|20476|#ffffff|#0099d8|62
 Виртус Энтелла|ENT|Комунале Кьявари|5535|#ffffff|#00a3e0|61`,
-XFRA2:`Булонь|USB|Либерасьон|14500|#e2001a|#000000|59
-Ле-Ман|LMFC|ММАрена|25064|#e2001a|#ffd700|61
-Нанси|ASNL|Марсель-Пико|20087|#e2001a|#ffffff|60`,
 XKSA1:`Аль-Хазм|HAZ|Аль-Хазм Клаб|8000|#ffd700|#000000|67
 Аль-Наджма|NAJ|Стадион короля Абдаллы, Бурайда|25000|#ffd700|#0047ab|66
 НЕОМ|NEO|Стадион короля Халида, Табук|12000|#000000|#00a3e0|70`,
 XITA3:`Беневенто|BEN|Чиро Вигорито|16867|#ffd700|#e2001a|64
 Кротоне|CRO|Эцио Скида|16640|#0047ab|#e2001a|62`,
-XFRA3:`Бордо|GIR|Матмю Атлантик|42115|#002d62|#ffffff|72
-Дижон|DFCO|Гастон-Жерар|15995|#e2001a|#ffffff|62
-Ним|NIM|Стад дез Костьер|18364|#e2001a|#ffffff|63`,
+XFRA3:`Бордо|GIR|Матмю Атлантик|42115|#002d62|#ffffff|72`,
 XPOR3:`Белененсеш САД|BSAD|Эштадиу Насьонал|37593|#0047ab|#ffffff|64`,
 XRUS3:`Уфа|UFA|Нефтяник|15132|#0047ab|#00843d|62
 Тамбов|TAM|Мордовия Арена|44000|#0047ab|#ffffff|60`,
@@ -960,11 +955,8 @@ XITA5:`СПАЛ|SPL|Паоло Мацца|16134|#87ceeb|#ffffff|65
 Порденоне|PRD|Гвидо Теги|3089|#000000|#00843d|61
 Асколи|ASC|Чино э Лилло Дель Дука|12461|#000000|#ffffff|62`,
 XGER5:`Вюрцбургер Киккерс|WUE|Флайерс Арена|13090|#e2001a|#ffffff|60`,
-XFRA5:`Сошо|SOC|Огюст Бональ|20005|#ffd700|#003399|63
-Валансьен|VAF|Стад дю Эно|25172|#e2001a|#ffffff|61
-Ньор|NIO|Рене Гайяр|10898|#0047ab|#ffffff|60
-Шамбли|CHB|Пьер Брисон|3000|#000000|#ffffff|58
-Шатору|CHT|Гастон Пети|17072|#0047ab|#ffffff|59`,
+XFRA5:`Ньор|NIO|Рене Гайяр|10898|#0047ab|#ffffff|60
+Шамбли|CHB|Пьер Брисон|3000|#000000|#ffffff|58`,
 ROU1:`ФКСБ|FCS|Арена Национала|55634|#d2122e|#0047ab|70
 ЧФР Клуж|CFR|Константин Рэдулеску|22198|#800020|#ffffff|68
 Университатя Крайова|UCV|Ион Облеменко|30983|#0047ab|#ffffff|67
@@ -1314,30 +1306,532 @@ AUT1:['Ред Булл Зальцбург','Рапид Вена','Вольфсб
 DEN1:['Мидтьюлланн','Копенгаген','Орхус','Брондбю'],CZE1:['Славия Прага','Виктория Пльзень','Спарта Прага','Яблонец'],CRO1:['Динамо Загреб','Локомотива','Риека','Осиек'],
 SRB1:['Црвена Звезда','Партизан','Войводина'],POL1:['Легия','Лех Познань','Пяст Гливице'],NOR1:['Мольде','Будё-Глимт','Русенборг'],SWE1:['Юргорден','Мальмё','Хаммарбю'],KAZ1:['Астана','Кайрат','Ордабасы']};
 
+// ===== v37: новые дивизионы и лиги (сезон 2024/25, для весенне-осенних лиг — 2024) =====
+Object.assign(DATA,{
+ENG4:`Донкастер Роверс|DON|Эко-Пауэр Стэдиум|15231|#e2001a|#ffffff|60
+Порт Вейл|PVA|Вейл Парк|15036|#ffffff|#000000|59
+Брэдфорд Сити|BRA|Вэлли Пэрейд|25136|#7a003c|#f9b233|60
+АФК Уимблдон|WIM|Черри Ред Рекордс Стэдиум|9215|#0033a0|#fbe122|57
+Уолсолл|WAL|Бесском Стэдиум|11300|#e2001a|#ffffff|57
+Ноттс Каунти|NCO|Медоу Лейн|19841|#000000|#ffffff|58
+Честерфилд|CHF|Сайт Стэдиум|10500|#0033a0|#ffffff|57
+Гримсби Таун|GRI|Бланделл Парк|9546|#000000|#ffffff|57
+Колчестер Юнайтед|COL|Джоби Стэдиум|10105|#0033a0|#ffffff|55
+Солфорд Сити|SAL|Перидейс Стэдиум|5108|#e2001a|#ffffff|56
+Милтон Кинс Донс|MKD|Стэдиум MK|30500|#ffffff|#000000|58
+Суиндон Таун|SWI|Каунти Граунд|15728|#e2001a|#ffffff|56
+Джиллингем|GIL|Пристфилд|11582|#0033a0|#ffffff|56
+Кру Александра|CRE|Глэдстоун Брандс|10153|#e2001a|#ffffff|55
+Транмир Роверс|TRA|Прентон Парк|16587|#ffffff|#0033a0|55
+Флитвуд Таун|FLE|Хайбери Стэдиум|5327|#e2001a|#ffffff|56
+Челтнем Таун|CHE|Уиддон Роуд|7066|#e2001a|#ffffff|54
+Карлайл Юнайтед|CAR|Брантон Парк|17949|#0033a0|#ffffff|55
+Бромли|BRO|Хейс Лейн|5000|#ffffff|#000000|54
+Аккрингтон Стэнли|ACC|Кроун Граунд|5450|#e2001a|#ffffff|54
+Харрогейт Таун|HAR|Уэтерби Роуд|5000|#fbe122|#000000|53
+Барроу|BAR|Холкер Стрит|5045|#0033a0|#ffffff|54
+Ньюпорт Каунти|NEW|Родни Пэрейд|7850|#f9b233|#000000|53
+Моркам|MOR|Мазума Стэдиум|6476|#e2001a|#ffffff|52`,
+XENG5:`Барнет|BAR|Хайв Стэдиум|6500|#f9b233|#000000|53
+Олдем Атлетик|OLD|Баундари Парк|13513|#0033a0|#ffffff|55`,
+FRA3:`Дижон|DIJ|Гастон-Жерар|15459|#e2001a|#ffffff|58
+Сошо|SOC|Огюст-Бональ|20005|#fbe122|#002d62|58
+Ле-Ман|LEM|МММ Арена|25064|#e2001a|#fbe122|57
+Нанси|NAN|Марсель-Пико|20087|#e2001a|#ffffff|57
+Булонь|BOU|Либасьон|14500|#e2001a|#000000|55
+Валансьен|VAL|Стад дю Эно|25172|#e2001a|#ffffff|56
+Кевийи-Руан|QRM|Робер-Дьошон|12018|#fbe122|#e2001a|54
+Конкарно|CON|Гийом-Абгралль|6500|#e2001a|#fbe122|53
+Ним|NIM|Стад дез Антонен|8000|#e2001a|#ffffff|55
+Орлеан|ORL|Стад де ла Сурс|7533|#fbe122|#002d62|54
+Руан|ROU|Робер-Дьошон|12018|#e2001a|#ffffff|54
+Версаль|VER|Жан-Бутен|3000|#002d62|#ffffff|53
+Шатору|CHA|Гастон-Пети|17072|#002d62|#ffffff|53
+Бур-ан-Бресс|BOU|Марсель-Верше|11400|#e2001a|#ffffff|52
+Вильфранш|VIL|Армана-Шевалье|3200|#002d62|#ffffff|51
+Обань|AUB|Де Лагюр|3000|#e2001a|#ffffff|51
+Пари 13 Атлетико|P13|Шарлети|20000|#00a3e0|#ffffff|50`,
+SCO3:`Инвернесс|ICT|Каледониан Стэдиум|7512|#002d62|#e2001a|56
+Куин оф зе Саут|QOS|Палмерстон Парк|8690|#002d62|#ffffff|54
+Арброт|ARB|Гейфилд Парк|6600|#7a003c|#ffffff|54
+Ков Рейнджерс|COV|Балморал Стэдиум|2602|#002d62|#ffffff|52
+Келти Хартс|KEL|Нью Парк|2181|#7a003c|#ffffff|52
+Аллоа Атлетик|ALL|Индодрил Стэдиум|3100|#000000|#fbe122|52
+Монтроз|MON|Линкс Парк|4936|#002d62|#ffffff|51
+Стенхаусмьюр|STE|Охилвью Парк|3746|#7a003c|#ffffff|51
+Аннан Атлетик|ANN|Гейлс Парк|2504|#000000|#f9b233|50
+Думбартон|DUM|Си-Джи-Си Стэдиум|2020|#fbe122|#000000|50`,
+AUT2:`Адмира Ваккер|ADM|БСФЗ-Арена|10600|#e2001a|#000000|56
+Рид|RIE|Иннфиртель-Арена|7680|#000000|#e2001a|57
+Санкт-Пёльтен|STP|НВ-Арена|8000|#002d62|#ffffff|55
+Аустрия Лустенау|LUS|Райхсхофштадион|5138|#00843d|#ffffff|56
+Капфенберг|KAP|Франц-Фекете|12000|#000000|#e2001a|52
+Ферст Вена|FVI|Хоэ Варте|5500|#fbe122|#002d62|53
+Флоридсдорф|FAC|ФАК-Плац|3000|#002d62|#ffffff|52
+Хорн|HOR|Ферштед-Арена|3000|#e2001a|#000000|51
+Амштеттен|AMS|Эрцтемаркт|2500|#00843d|#ffffff|51
+Штрипфинг|STR|Штрипфинг|1500|#002d62|#ffffff|50
+Брегенц|BRE|Иммоагентур Штадион|8000|#e2001a|#ffffff|51
+Леобен|LEO|Монтанштадион|3000|#000000|#ffffff|50`,
+SUI2:`Тун|THU|Штокхорн-Арена|10014|#e2001a|#ffffff|59
+Арау|AAR|Брюгглифельд|8000|#ffffff|#e2001a|58
+Ксамакс|NEX|Маладьер|12000|#e2001a|#000000|56
+Вадуц|VAD|Райнпарк|7584|#e2001a|#002d62|56
+Стад Лозанн-Уши|SLO|Жюль-Ладумег|3000|#00843d|#ffffff|55
+Беллинцона|BEL|Комунале Беллинцона|5000|#e2001a|#ffffff|53
+Виль|WIL|Бергхольц|6048|#e2001a|#ffffff|53
+Шаффхаузен|SCH|Вефокс-Арена|8200|#fbe122|#000000|53
+Этуаль Каруж|ETC|Фонтенет|3000|#002d62|#ffffff|52
+Стад Ньон|NYO|Колови|7000|#e2001a|#ffffff|51`,
+DEN2:`Оденсе|OB|Натур Энерги Парк|15761|#002d62|#ffffff|62
+Фредерисия|FRE|Монжаса Парк|4000|#e2001a|#ffffff|58
+Кольдинг|KOL|Автоцентр Кольдинг|10000|#002d62|#ffffff|57
+Эсбьерг|EFB|Блю Уотер Арена|16942|#002d62|#ffffff|58
+Хорсенс|ACH|Каско Арена|10400|#fbe122|#000000|58
+Хвидовре|HVI|Пиле Арена|12000|#e2001a|#002d62|56
+Хобро|HOB|ДС Арена|7500|#fbe122|#000000|55
+Кёге|HBK|Кёге Арена|4000|#002d62|#ffffff|54
+Хиллерёд|HIL|Хиллерёд Стадион|3000|#e2001a|#ffffff|52
+Б.93|B93|Ёстерброс Стадион|7000|#ffffff|#00a3e0|53
+Венсюссель|VFF|Неро Стадион|10000|#002d62|#e2001a|54
+Роскилле|ROS|Роскилле Идретспарк|6000|#e2001a|#ffffff|51`,
+SWE2:`Дегерфорс|DEG|Стора Валле|12500|#e2001a|#ffffff|59
+Эстер|OST|Визма Арена|12000|#e2001a|#ffffff|59
+Хельсингборг|HIF|Олимпия|16500|#e2001a|#002d62|59
+Ландскруна|LAN|Ландскруна ИП|12000|#002d62|#ffffff|56
+Треллеборг|TRE|Вангаваллен|10000|#002d62|#ffffff|55
+Эргрюте|ORG|Гамла Уллеви|19000|#e2001a|#002d62|56
+Эребру|ORE|Бэренс Арена|12300|#000000|#ffffff|56
+Эстерсунд|OFK|Ямтландс Ворме Арена|8466|#e2001a|#000000|56
+Браге|BRA|Домнарвсваллен|6500|#00843d|#ffffff|54
+Гефле|GEF|Гефле Арена|6500|#002d62|#ffffff|54
+ГИФ Сундсвалль|GIF|NP3 Арена|8000|#e2001a|#ffffff|55
+Йёнчёпинг Сёдра|JSO|Стадсшугсваллен|5200|#00843d|#ffffff|53
+Утсиктен|UTS|Утсиктен|3000|#002d62|#fbe122|52
+Сандвикен|SAN|Ешёпарк|3000|#e2001a|#ffffff|52
+Шёвде|SKO|Сёдермальмсваллен|3000|#000000|#ffffff|51
+Оддеволд|ODD|Римнерсваллен|5000|#e2001a|#ffffff|51`,
+NOR2:`Волеренга|VIF|Интилити Арена|16555|#002d62|#e2001a|63
+Бруне|BRY|Бруне Стадион|4000|#e2001a|#ffffff|58
+Олесунн|AAL|Колор Лайн Стадион|10778|#fd8f1e|#002d62|59
+Стабек|STB|Нордик Пейпер Арена|7000|#002d62|#ffffff|58
+Согндал|SOG|Фосшаугане|5600|#000000|#ffffff|56
+Старт|STA|Сёрланде Арена|14448|#fbe122|#000000|57
+Лин|LYN|Бископсгате|3000|#e2001a|#ffffff|55
+Мьёндален|MJO|Консбергарена|4300|#000000|#ffffff|55
+Ранхейм|RAN|Экстра Арена|3000|#fbe122|#000000|54
+Конгсвингер|KIL|Гюрет|5824|#e2001a|#ffffff|54
+Мосс|MOS|Мельёс|6000|#fbe122|#002d62|54
+Эгерсунн|EGE|Идретсплассен|3000|#e2001a|#ffffff|53
+Раувосс|RAU|Норторм|3000|#002d62|#ffffff|52
+Осане|ASA|Осане Арена|3000|#fbe122|#002d62|52
+Левангер|LEV|Моан Арена|3000|#e2001a|#ffffff|51
+Сандес Ульф|SAN|Сандес Стадион|4969|#002d62|#ffffff|52`,
+POL2:`Висла Краков|WIS|Стадион им. Реймана|33130|#e2001a|#ffffff|62
+Арка Гдыня|ARK|Стадион Мейский|15139|#fbe122|#002d62|59
+Брук-Бет Термалица|TER|Брук-Бет Арена|4666|#fd8f1e|#000000|57
+Висла Плоцк|WPL|Орлен Арена|15004|#002d62|#ffffff|58
+Медзь Легница|MIE|Белый Орёл|6864|#00843d|#002d62|57
+Полония Варшава|POL|Стадион им. Казимежа|7150|#000000|#ffffff|56
+ЛКС Лодзь|LKS|Стадион им. Кражевского|18029|#e2001a|#ffffff|58
+Рух Хожув|RUC|Стадион Слёнский|54378|#002d62|#ffffff|58
+Гурник Ленчна|GOR|Стадион Гурника|7464|#00843d|#000000|55
+ГКС Тыхы|TYC|Стадион Мейский|15150|#00843d|#e2001a|55
+Одра Ополе|ODR|Стадион Ополе|11600|#e2001a|#002d62|55
+Сталь Жешув|STR|Стадион Мейский|11547|#002d62|#ffffff|54
+Хробры Глогув|CHR|Стадион Глогув|2817|#fd8f1e|#000000|54
+Знич Прушкув|ZNI|Стадион Знича|1977|#e2001a|#ffffff|52
+Котвица Колобжег|KOT|Стадион Колобжег|3000|#e2001a|#fbe122|52
+Погонь Седльце|POG|Стадион ОСИР|2500|#002d62|#e2001a|52
+Варта Познань|WAR|Стадион Варты|4694|#00843d|#ffffff|55
+Сталь Сталёва-Воля|SSW|Сталь Арена|4000|#00843d|#000000|52`,
+JPN2:`Симидзу С-Палс|SSP|Айхара Ниппон Стэдиум|20339|#fd8f1e|#002d62|62
+Иокогама ФК|YFC|Мицудзава|15046|#00a3e0|#ffffff|61
+В-Варен Нагасаки|NAG|Пис Стэдиум|20000|#002d62|#fd8f1e|60
+Вегалта Сэндай|VEG|Юртек Стэдиум|19694|#fbe122|#002d62|59
+Монтедио Ямагата|MON|НД Софт Стэдиум|20315|#002d62|#ffffff|58
+Фаджиано Окаяма|FAG|Си Стэдиум|20000|#7a003c|#ffffff|59
+Иваки ФК|IWA|Хавайанс Стэдиум|5066|#e2001a|#002d62|57
+Вентфорет Кофу|KOF|Кофу Стэдиум|15853|#002d62|#e2001a|58
+ДЖЕФ Юнайтед Тиба|JEF|Фукуда Дэнси Арена|19781|#fbe122|#00843d|58
+Токусима Вортис|TOK|Покари Свит Стэдиум|17924|#002d62|#00843d|57
+Ренофа Ямагути|REN|Исин Мемориал|20000|#fd8f1e|#002d62|55
+Блаублиц Акита|AKI|Соёгу Стадион|20125|#002d62|#ffffff|55
+Роассо Кумамото|KUM|Эгао Кэнко|32000|#e2001a|#ffffff|55
+Мито Холлихок|MIT|Ксебио Стэдиум|12000|#002d62|#ffffff|55
+Эхимэ ФК|EHI|Нинжинью Стэдиум|20919|#fd8f1e|#002d62|54
+Фудзиэда МЮФК|FUJ|Фудзиэда Соккер|13000|#7a003c|#ffffff|54
+Тотиги СК|TOC|Кансэки Стэдиум|18025|#fbe122|#002d62|54
+Теспакусацу Гумма|GUN|Сёда Сюзоку|15000|#002d62|#ffffff|53
+Кагосима Юнайтед|KAG|Сиранами Стэдиум|19934|#002d62|#ffffff|53
+Оита Тринита|OIT|Резонак Дом|40000|#002d62|#fbe122|57`,
+IRL1:`Шелбурн|SHE|Толка Парк|5700|#e2001a|#ffffff|56
+Шемрок Роверс|SHA|Таллахт Стэдиум|10000|#00843d|#ffffff|58
+Сент-Патрикс Атлетик|STP|Ричмонд Парк|5340|#e2001a|#ffffff|55
+Дерри Сити|DER|Брэндиуэлл|3700|#e2001a|#ffffff|55
+Богемианс|BOH|Далимаунт Парк|4500|#e2001a|#000000|54
+Голуэй Юнайтед|GAL|Иамон Диси Парк|5000|#7a003c|#ffffff|52
+Слайго Роверс|SLI|Шоуграунд|5500|#e2001a|#ffffff|52
+Уотерфорд|WAT|РСК|5160|#002d62|#ffffff|51
+Дроэда Юнайтед|DRO|Уэстон Хоумс Стэдиум|3500|#002d62|#e2001a|50
+Дандолк|DUN|Оррийл Парк|4500|#ffffff|#000000|52`,
+NIR1:`Линфилд|LIN|Уиндзор Парк|18434|#002d62|#ffffff|54
+Ларн|LAR|Инвер Парк|3000|#e2001a|#ffffff|53
+Клифтонвилл|CLI|Солитьюд|3000|#e2001a|#ffffff|51
+Гленторан|GLE|Овал|6050|#00843d|#e2001a|52
+Колрейн|COL|Шоугрунд|4000|#002d62|#ffffff|50
+Крузейдерс|CRU|Сивью|3383|#e2001a|#000000|50
+Данганнон Свифтс|DSW|Стэнгмор Парк|2000|#ffffff|#002d62|47
+Портадаун|POR|Шамрок Парк|3940|#e2001a|#ffffff|47
+Гленавон|GLA|Морнингтон Парк|4000|#002d62|#ffffff|47
+Карик Рейнджерс|CAR|Тейлорс Авеню|6000|#fbe122|#000000|46
+Баллимена Юнайтед|BAL|Шоугрунд Баллимена|4390|#002d62|#ffffff|47
+Лафголл|LOU|Лейк-Вью Парк|2000|#e2001a|#ffffff|45`,
+FIN1:`ХИК|HJK|Болт Арена|10770|#002d62|#ffffff|58
+КуПС|KUP|Вяре Арена|5000|#fbe122|#000000|56
+СЯК|SJK|ОмаСП Стадион|6000|#000000|#002d62|55
+Ильвес|ILV|Тампере Стадион|16800|#fbe122|#00843d|55
+Интер Турку|INT|Велхо Арена|9372|#000000|#002d62|53
+ВПС|VPS|Хиеталахти|4600|#000000|#ffffff|52
+Гнистан|GNI|Ойхиа|3000|#fbe122|#002d62|50
+Хака|HAK|Таммелан|3500|#ffffff|#000000|51
+АК Оулу|ACO|Раатти|4392|#e2001a|#000000|50
+Лахти|LAH|Лахти Стадион|14465|#002d62|#ffffff|51
+Экенес|EIF|Ексерин|1500|#e2001a|#ffffff|48
+Мариехамн|IFK|Вике|1650|#000000|#00843d|48`,
+ISL1:`Викингур Рейкьявик|VIK|Викинсвёлдюр|1449|#e2001a|#000000|55
+Брейдаблик|BRE|Коупавогсвёлдюр|3009|#00843d|#ffffff|54
+Валюр|VAL|Хлидаренди|2465|#e2001a|#ffffff|53
+Стьярнан|STJ|Самсунгвёлдюр|1400|#002d62|#ffffff|51
+КР Рейкьявик|KR|Мейстаравеллир|2781|#000000|#ffffff|51
+ФХ|FH|Кайпланкрикавёлдюр|6450|#000000|#ffffff|51
+ИА Акранес|IA|Нордюралвёлдюр|5550|#fbe122|#000000|50
+КА Акюрейри|KA|Гредисвёлдюр|1645|#fbe122|#002d62|49
+Фрам|FRA|Ульфарсау|1500|#002d62|#ffffff|48
+ХК Коупавогюр|HK|Коуринн|1500|#e2001a|#ffffff|47
+Вестри|VES|Олафсвёлдюр|1000|#002d62|#ffffff|46
+Фюлкир|FYL|Тойоттавёлдюр|1500|#fd8f1e|#000000|46`,
+GEO1:`Динамо Тбилиси|DTB|Динамо Арена|54549|#002d62|#ffffff|57
+Динамо Батуми|DBA|Батуми Арена|20000|#002d62|#ffffff|56
+Торпедо Кутаиси|TOR|Рамаз Шенгелия|14700|#000000|#ffffff|54
+Иберия 1999|IBE|Михеил Месхи|27223|#00843d|#ffffff|54
+Дила|DIL|Тенгиз Бурджанадзе|5000|#002d62|#ffffff|52
+Самгурали|SAM|Центральный, Цхалтубо|3000|#00843d|#ffffff|51
+Гагра|GAG|Мтацминда|4000|#e2001a|#ffffff|50
+Телави|TEL|Центральный, Телави|3000|#00843d|#ffffff|49
+Спаэри|SPA|Мтацминда|4000|#002d62|#fbe122|48
+Колхети-1913|KOL|Фазиси|6000|#002d62|#ffffff|48`,
+ARM1:`Пюник|PYU|Республиканский стадион|14403|#002d62|#e2001a|53
+Арарат-Армения|ARA|Республиканский стадион|14403|#fbe122|#000000|53
+Ноа|NOA|Абовян Сити|3946|#002d62|#ffffff|53
+Урарту|URA|Урарту Стэдиум|5000|#fbe122|#002d62|51
+Алашкерт|ALA|Алашкерт Стэдиум|6850|#002d62|#ffffff|51
+Арарат Ереван|ARE|Вазген Саркисян|5000|#e2001a|#ffffff|50
+Ширак|SHI|Гюмри Сити|2844|#000000|#fd8f1e|48
+Ван|VAN|Чаренцаван|2000|#002d62|#ffffff|47
+Гандзасар|GAN|Капан Сити|3500|#fbe122|#002d62|47
+БКМА|BKM|Ереван|3000|#e2001a|#002d62|47`,
+BLR1:`Динамо Минск|DMI|Динамо|22246|#002d62|#ffffff|56
+БАТЭ|BAT|Борисов-Арена|13126|#fbe122|#002d62|56
+Шахтёр Солигорск|SHS|Строитель|4200|#fd8f1e|#000000|55
+Неман|NEM|Неман|8479|#e2001a|#ffffff|52
+Торпедо-БелАЗ|TBZ|Торпедо, Жодино|6524|#00843d|#ffffff|52
+Ислочь|ISL|ФОК Ислочь|3000|#002d62|#ffffff|50
+Динамо Брест|DBR|ОСК Брестский|10060|#002d62|#ffffff|51
+Гомель|GOM|Центральный, Гомель|14307|#00843d|#ffffff|50
+Минск|MIN|Минск-Арена|3000|#e2001a|#002d62|49
+Слуцк|SLU|Городской, Слуцк|1896|#002d62|#ffffff|48
+Нафтан|NAF|Атлант|5300|#00843d|#000000|48
+Витебск|VIT|Центральный СК|8144|#e2001a|#ffffff|48
+Славия Мозырь|SLA|Юность|5353|#e2001a|#ffffff|48
+Арсенал Дзержинск|ARS|Арсенал Арена|1500|#e2001a|#000000|47
+Сморгонь|SMO|Юность, Сморгонь|3000|#e2001a|#ffffff|46
+Макслайн|MAK|Городской, Рогачёв|2000|#fd8f1e|#002d62|46`,
+LAT1:`РФШ|RFS|ЛНК Спорт Парк|2300|#002d62|#ffffff|55
+Рига|RIG|Сконто|9500|#002d62|#ffffff|53
+Ауда|AUD|Кегумс|1500|#000000|#fbe122|50
+Валмиера|VAL|Валмиера Олимпийский|1000|#fd8f1e|#000000|49
+Лиепая|LIE|Даугава, Лиепая|5000|#002d62|#e2001a|48
+Даугавпилс|DAU|Центральный, Даугавпилс|4100|#e2001a|#ffffff|47
+Метта|MET|Сконто 2|1000|#002d62|#ffffff|46
+Тукумс 2000|TUK|Тукумс|1000|#e2001a|#ffffff|45
+Гробиня|GRO|Гробиня|1000|#00843d|#ffffff|45
+Елгава|JEL|Земгале Олимпийский|1560|#002d62|#ffffff|45`,
+LTU1:`Жальгирис|ZAL|ЛФФ Стадион|5067|#00843d|#ffffff|54
+Судува|SUD|АРВИ Арена|6250|#e2001a|#ffffff|51
+Кауно Жальгирис|KZA|Дарюс и Гирянас|15000|#00843d|#000000|50
+Хегельманн|HEG|Кауно Аренос|2000|#e2001a|#ffffff|49
+Паневежис|PAN|Аукштайтия|6600|#fbe122|#002d62|50
+ФА Шяуляй|SIA|Савивальдибес|3500|#e2001a|#ffffff|47
+Банга|BAN|Гаргждай|2250|#000000|#ffffff|46
+Джюгас|DZI|Тельшяй|3000|#002d62|#ffffff|45
+Ритеряй|RIT|ЛФФ Стадион|5067|#002d62|#ffffff|46
+Шилас|SIL|Казлу-Руда|1500|#00843d|#ffffff|44`,
+EST1:`Флора|FLO|А. Ле Кок Арена|14336|#00843d|#ffffff|51
+Левадия|LEV|Кадриорг|5000|#00843d|#fbe122|51
+Пайде|PAI|Пайде Линнастаадион|1000|#fd8f1e|#000000|48
+Нымме Калью|NOM|Хийу|650|#000000|#e2001a|47
+Калев|KAL|Кадриорг|5000|#e2001a|#ffffff|45
+Вапрус|VAP|Пярну Рахвастаадион|1500|#002d62|#ffffff|44
+Харью|HAR|Ласнамяэ|1000|#e2001a|#ffffff|44
+Курессааре|KUR|Курессааре Линнастаадион|2000|#002d62|#fbe122|44
+Таммека|TAM|Тамме|1600|#002d62|#ffffff|45
+Транс Нарва|TRA|Кренгольм|1000|#e2001a|#002d62|45`,
+BIH1:`Зриньски|ZRI|Под Бияелим Бриегом|9000|#e2001a|#ffffff|56
+Борац Баня-Лука|BOR|Градски Баня-Лука|10030|#e2001a|#002d62|55
+Сараево|SAR|Кошево|34500|#7a003c|#ffffff|54
+Железничар Сараево|ZEL|Гребавица|16000|#002d62|#ffffff|53
+Вележ|VEL|Рођени|7000|#e2001a|#ffffff|52
+Широки Бриег|SIR|Пецара|7000|#002d62|#ffffff|51
+Посушье|POS|Мокри Долац|8000|#002d62|#ffffff|49
+Слобода Тузла|SLO|Тушань|7200|#e2001a|#000000|49
+Игман Конич|IGM|Градски Конич|3000|#e2001a|#ffffff|48
+Звезда 09|ZVE|Градски Биелина|5000|#e2001a|#ffffff|47
+Радник Биелина|RAD|Градски Биелина|6000|#002d62|#ffffff|47
+ГОШК Габела|GOS|Перун|3000|#002d62|#e2001a|46`,
+ALB1:`Эгнатия|EGN|Эльбасан Арена|12800|#e2001a|#000000|50
+Партизани|PAR|Аир Албания|22500|#e2001a|#ffffff|51
+Тирана|TIR|Сельман Стермаси|9500|#fbe122|#002d62|50
+Влазния|VLA|Лорос Борич|16000|#e2001a|#002d62|49
+Скендербеу|SKE|Скендербеу|12000|#e2001a|#ffffff|48
+Динамо Тирана|DIN|Аир Албания|22500|#002d62|#ffffff|48
+Теута|TEU|Нико Дово|12040|#7a003c|#ffffff|48
+Байдени|BYL|Адем Ярмадхи|4000|#002d62|#ffffff|45
+Эльбасани|ELB|Эльбасан Арена|12800|#00843d|#ffffff|45
+Кукеси|KUK|Зеки Ширбани|6000|#fd8f1e|#000000|45`,
+MDA1:`Шериф|SHE|Шериф Стэдиум|12746|#fbe122|#000000|56
+Петрокуб|PET|Сарата-Галбена|1000|#e2001a|#ffffff|50
+Милсами|MIL|Орхей|2500|#e2001a|#ffffff|49
+Зимбру|ZIM|Зимбру|10500|#fbe122|#00843d|50
+Дачия Буюкань|DAC|Зимбру|10500|#002d62|#ffffff|47
+Бэлць|BAL|Олимпия|5953|#e2001a|#ffffff|47
+Спартанц|SPA|Спартанц|1500|#e2001a|#000000|45
+Флорешть|FLO|Флорешть|1000|#00843d|#ffffff|44`,
+MNE1:`Будучност|BUD|Под Горицом|15230|#002d62|#ffffff|50
+Дечич|DEC|Тушки Под|2000|#e2001a|#ffffff|48
+Сутьеска|SUT|Градски Никшич|5214|#002d62|#ffffff|48
+Младост ДГ|MLA|Д.Г. Арена|4300|#e2001a|#ffffff|47
+Петровац|PET|Под Малим Брдом|1630|#e2001a|#ffffff|46
+Морнар|MOR|Топоља|1500|#002d62|#ffffff|45
+Арсенал Тиват|ART|Под Врмцем|1200|#e2001a|#ffffff|45
+Йездинство|JED|Бело-Поле|2000|#002d62|#ffffff|44
+Бокель|BOK|Под Врмцем|1200|#002d62|#ffffff|44
+Отрант|OTR|Олимпик Ульцинь|1500|#fbe122|#000000|43`,
+CHN1:`Шанхай Порт|SPO|Пудун Футбол Стэдиум|37000|#e2001a|#ffffff|63
+Шанхай Шэньхуа|SSH|Хункоу|33060|#002d62|#ffffff|62
+Чэнду Жунчэн|CDR|Феникс Хилл|50695|#e2001a|#fbe122|60
+Бэйцзин Гоань|BGA|Рабочий стадион|68000|#00843d|#ffffff|61
+Шаньдун Тайшань|STS|Цзинань Олимпийский|56808|#fd8f1e|#ffffff|61
+Тяньцзинь Цзиньмэньху|TJJ|Тяньцзинь Олимпийский|54696|#002d62|#ffffff|57
+Чжэцзян|ZJP|Хуанлун|51971|#00843d|#ffffff|57
+Хэнань|HEN|Ханьхай|29000|#e2001a|#fd8f1e|56
+Ухань Три Таунс|WTT|Ухань Спортс Центр|54357|#002d62|#ffffff|56
+Циндао Вест Кост|QWC|Цзюйсян|60000|#002d62|#fbe122|55
+Циндао Хайню|QHN|Юсуань Футбол|50000|#e2001a|#ffffff|54
+Мэйчжоу Хакка|MZH|Мэйсянь Тяньюань|20221|#e2001a|#ffffff|54
+Цанчжоу Майти Лайонс|CML|Цанчжоу Стэдиум|31836|#002d62|#ffffff|53
+Шэньчжэнь Пэн Сити|SPC|Шэньчжэнь Ювэньшэн|45000|#e2001a|#000000|53
+Наньтун Чжиюнь|NTZ|Наньтун Олимпийский|32244|#000000|#ffffff|52
+Чанчунь Ятай|CCY|Чанчунь Ятай|25000|#fd8f1e|#002d62|53`,
+EGY1:`Аль-Ахли Каир|AHL|Каир Интернэшнл|75000|#e2001a|#ffffff|70
+Замалек|ZAM|Каир Интернэшнл|75000|#ffffff|#e2001a|66
+Пирамидс|PYR|30 июня|30000|#002d62|#ffffff|65
+Аль-Масри|MAS|Порт-Саид|18000|#00843d|#ffffff|59
+Модерн Спорт|MOD|Джафар Арена|15000|#fd8f1e|#000000|56
+ЗЕД|ZED|ЗЕД Арена|5000|#002d62|#ffffff|56
+Исмаили|ISM|Исмаилия|18525|#fbe122|#002d62|56
+Смуха|SMO|Александрия|19676|#002d62|#ffffff|55
+ЭНППИ|ENP|Петро Спорт|16000|#e2001a|#ffffff|55
+Аль-Иттихад Александрия|ITH|Александрия|19676|#00843d|#ffffff|56
+Эль-Гуна|GOU|Эль-Гуна|12000|#fd8f1e|#ffffff|53
+Петроджет|PJE|Суэц|27000|#002d62|#e2001a|53
+Фарко|PHA|Александрия|19676|#00a3e0|#ffffff|52
+Харас эль-Ходуд|HAR|Александрия|19676|#00843d|#000000|52
+Талаэа эль-Гейш|TAL|Гехаз эль-Реяда|20000|#e2001a|#000000|53
+Керамика Клеопатра|CER|Каир|5000|#fd8f1e|#000000|55
+Газль эль-Махалла|GHA|Махалла|29000|#fbe122|#002d62|51
+Банк эль-Ахли|BAN|Каир|5000|#00843d|#ffffff|53`,
+MAR1:`Раджа|RAJ|Мохаммед V|45000|#00843d|#ffffff|64
+Видад|WAC|Мохаммед V|45000|#e2001a|#ffffff|64
+ФАР Рабат|FAR|Мулай Хассан|22000|#e2001a|#00843d|62
+Беркан|RSB|Муниципальный, Беркан|15000|#fd8f1e|#000000|62
+ФЮС Рабат|FUS|ФЮС Стадион|8000|#e2001a|#ffffff|57
+МАС Фес|MAS|Фес Комплекс|45000|#fbe122|#000000|56
+Хассания Агадир|HUS|Адрар|45480|#e2001a|#fbe122|56
+Иттихад Танжер|IRT|Ибн Баттута|65000|#002d62|#ffffff|56
+Дифаа Эль-Джадида|DHJ|Эль-Абди|15000|#e2001a|#00843d|54
+Юньон Туарга|UTS|Рабат|10000|#002d62|#ffffff|53
+Олимпик Сафи|OCS|Эль-Масира|15000|#002d62|#ffffff|54
+Магриб Тетуан|MAT|Саниат Рмель|10000|#e2001a|#ffffff|53
+Ренессанс Земамра|RCZ|Эль-Абди|15000|#002d62|#ffffff|52
+Женесс Суалем|JSS|Суалем|3000|#00843d|#ffffff|51
+Шабаб Мохаммедия|SCC|Эль-Бачир|10000|#e2001a|#000000|51
+КОД Мекнес|COD|Мекнес|20000|#e2001a|#00843d|52`,
+RSA1:`Мамелоди Сандаунс|SUN|Лофтус Версфельд|51762|#fbe122|#002d62|68
+Орландо Пайретс|ORL|Орландо Стэдиум|37139|#000000|#ffffff|64
+Кайзер Чифс|KAI|Соккер Сити|94736|#fbe122|#000000|62
+Стелленбош|STE|Дэнни Джордаан|5000|#7a003c|#ffffff|60
+Сехухуне Юнайтед|SEK|Пэйтер Мокаба|45264|#e2001a|#ffffff|57
+СуперСпорт Юнайтед|SSU|Лукас Мориппе|28900|#002d62|#ffffff|57
+Полокване Сити|POL|Пэйтер Мокаба|45264|#00843d|#fbe122|54
+ТС Гэлакси|TSG|Мбомбела|40929|#e2001a|#002d62|55
+Голден Эрроуз|GAR|Кингз Парк|52000|#00843d|#fbe122|55
+АмаЗулу|AMA|Мозес Мабида|62760|#00843d|#ffffff|56
+Чиппа Юнайтед|CHI|Нельсон Мандела Бэй|46000|#002d62|#ffffff|53
+Ричардс Бэй|RBY|Кингз Парк|52000|#002d62|#fbe122|53
+Магеси|MAG|Пэйтер Мокаба|45264|#fbe122|#002d62|51
+Марумо Галлантс|MGA|Драгон Ринг|20000|#fbe122|#7a003c|51
+Кейптаун Сити|CTC|Атлон|30000|#002d62|#fbe122|56
+Роял АМ|RAM|Харри Гвала|12000|#000000|#fbe122|52`,
+CHI1:`Коло-Коло|COL|Монументаль Давид Арельяно|43000|#ffffff|#000000|63
+Универсидад де Чили|UCH|Насьональ|48745|#002d62|#e2001a|62
+Универсидад Католика|UCA|Кларо Арена|20000|#ffffff|#002d62|61
+Палестино|PAL|Ла-Сиснера|12000|#00843d|#e2001a|58
+Унион Ла-Калера|ULC|Николас Чауан|9200|#e2001a|#ffffff|55
+Кобрелоа|COB|Сарахия|12000|#fd8f1e|#ffffff|54
+Эвертон Винья-дель-Мар|EVE|Сауссалито|22360|#002d62|#fbe122|55
+Уачипато|HUA|Уачипато-ЧАП|10500|#002d62|#000000|56
+Аудакс Итальяно|AUD|Бисентенарио Ла-Флорида|12000|#00843d|#ffffff|54
+О’Хиггинс|OHI|Эль-Теньенте|13849|#00a3e0|#ffffff|56
+Ньюбленсе|NUB|Нелсон Оярсун|12000|#e2001a|#ffffff|53
+Депортес Икике|IQU|Тьерра-де-Кампеонес|13171|#00a3e0|#ffffff|53
+Унион Эспаньола|UES|Санта-Лаура|19887|#e2001a|#fbe122|55
+Кокимбо Унидо|COQ|Франсиско Санчес Румораросо|18750|#fbe122|#000000|55
+Кобресаль|CBS|Эль-Кобре|20752|#fd8f1e|#ffffff|53
+Депортес Копьяпо|COP|Луис Вальенсуэла Ортега|8000|#fbe122|#002d62|52`,
+COL1:`Атлетико Насьональ|NAC|Атанасио Хирардот|40943|#00843d|#ffffff|64
+Мильонариос|MIL|Эль-Кампин|36343|#002d62|#ffffff|63
+Америка Кали|AME|Паскуаль Герреро|38588|#e2001a|#ffffff|62
+Депортиво Кали|CAL|Депортиво Кали|42000|#00843d|#ffffff|60
+Индепендьенте Медельин|DIM|Атанасио Хирардот|40943|#e2001a|#002d62|61
+Хуниор|JUN|Метрополитано Роберто Мелендес|46692|#e2001a|#ffffff|62
+Санта-Фе|SFE|Эль-Кампин|36343|#e2001a|#ffffff|60
+Атлетико Букараманга|BUC|Альфонсо Лопес|25000|#fbe122|#00843d|59
+Депортес Толима|TOL|Мануэль Мурильо Торо|28100|#7a003c|#fbe122|60
+Онсе Кальдас|ONC|Паленке|31611|#ffffff|#000000|58
+Депортиво Перейра|PER|Эрнан Рамирес Вильегас|30297|#fbe122|#e2001a|57
+Агилас Дорадас|AGU|Альберто Грисалес|14000|#fbe122|#000000|56
+Депортиво Пасто|PAS|Либертад|20665|#e2001a|#002d62|55
+Энвигадо|ENV|Полидепортиво Сур|12000|#fd8f1e|#00843d|54
+Ла-Экидад|EQU|Метрополитано де Течо|8000|#00843d|#ffffff|54
+Альянса Вальедупар|ALI|Армандо Маэстре|11000|#fd8f1e|#002d62|53
+Фортелеса|FOR|Метрополитано де Течо|8000|#000000|#ffffff|53
+Патриотас Бояка|PAT|Ла-Индепенденсия|20000|#e2001a|#fbe122|52
+Хагуарес де Кордоба|JAG|Хараман|20000|#002d62|#fbe122|52
+Бояка Чико|BCH|Ла-Индепенденсия|20000|#002d62|#ffffff|52`,
+URU1:`Пеньяроль|PEN|Кампеон-дель-Сигло|40005|#fbe122|#000000|64
+Насьональ Монтевидео|NAC|Гран-Парке-Сентраль|34000|#ffffff|#002d62|63
+Дефенсор Спортинг|DEF|Луис Франсини|18000|#7a003c|#ffffff|58
+Ливерпуль Монтевидео|LIV|Белведере|10000|#000000|#002d62|58
+Данубио|DAN|Хардинес-дель-Иподромо|14401|#ffffff|#000000|57
+Расинг Монтевидео|RAC|Остерия Литоральо|8500|#00843d|#ffffff|56
+Серро-Ларго|CEL|Антонио Убилья|9000|#002d62|#ffffff|55
+Бостон Ривер|BOS|Сантьяго Бернабеу (Ривера)|5000|#00843d|#ffffff|55
+Монтевидео Уондерерс|WAN|Альфредо Виера|11000|#000000|#ffffff|55
+Прогресо|PRO|Абраам Паладино|8000|#e2001a|#fbe122|53
+Депортиво Мальдонадо|MAL|Доминго Бурхуэна|22000|#e2001a|#00843d|54
+Феникс|FEN|Парке-Капурро|5500|#7a003c|#ffffff|53
+Серро|CER|Луис Троччоли|25000|#00a3e0|#e2001a|53
+Мирамар Мисьонес|MIR|Парке-Луис-Мендес|5000|#000000|#00a3e0|52
+Ривер Плейт Монтевидео|RIV|Саройя|5000|#e2001a|#ffffff|53
+Рампла Хуниорс|RAM|Олимпико|6000|#00843d|#e2001a|51`,
+ECU1:`ЛДУ Кито|LDU|Родриго Пас Дельгадо|41575|#ffffff|#002d62|64
+Индепендьенте дель Валье|IDV|Банко Гуаякиль|12000|#000000|#002d62|65
+Барселона Гуаякиль|BSC|Монументаль Банко Пичинча|57267|#fbe122|#000000|63
+Эмелек|EME|Джордж Капвелл|40000|#002d62|#ffffff|59
+Аукас|AUC|Гонсало Писарро|18799|#e2001a|#fbe122|57
+Универсидад Католика Кито|UCK|Олимпико Атауальпа|35742|#002d62|#ffffff|57
+Дельфин|DEL|Хокай|17000|#fbe122|#002d62|55
+Оренсе|ORE|Нуэве де Майо|16456|#00843d|#ffffff|56
+Эль-Насьональ|ENA|Олимпико Атауальпа|35742|#e2001a|#002d62|55
+Макара|MAC|Бельявиста|17000|#00a3e0|#ffffff|54
+Мушук Руна|MUS|Эчалече|5000|#e2001a|#ffffff|53
+Текнико Университарио|TEC|Бельявиста|17000|#e2001a|#ffffff|54
+Либертад Лоха|LIB|Федерико Паэс|14935|#fbe122|#002d62|53
+Кумбая|CUM|Олимпико Атауальпа|35742|#e2001a|#ffffff|52
+Депортиво Куэнка|CUE|Алехандро Серрано Агилар|16540|#e2001a|#000000|54
+Имбабура|IMB|Олимпико де Ибарра|18600|#fd8f1e|#002d62|51`,
+PER1:`Университарио|UNI|Монументаль|80093|#fbe122|#7a003c|62
+Альянса Лима|ALI|Алехандро Вильянуэва|35000|#002d62|#ffffff|62
+Спортинг Кристал|SCR|Альберто Гальярдо|11600|#00a3e0|#ffffff|61
+Мельгар|MEL|Монументаль УНСА|40217|#e2001a|#000000|57
+Сьенсиано|CIE|Гарсиласо де ла Вега|45056|#e2001a|#ffffff|56
+Спорт Уанкайо|SHU|Уанкайо|20000|#e2001a|#fbe122|54
+Куско|CUS|Гарсиласо де ла Вега|45056|#fbe122|#000000|54
+АДТ Тарма|ADT|Унион Тарма|9100|#002d62|#ffffff|53
+Атлетико Грау|GRA|Кампеонисимо|25000|#fbe122|#ffffff|53
+Депортиво Гарсиласо|DGA|Гарсиласо де ла Вега|45056|#00a3e0|#ffffff|53
+Альянса Атлетико|ALA|Кампеонисимо|25000|#002d62|#ffffff|53
+Комерсиантес Унидос|COM|Ла Альфомбра Роха|8000|#e2001a|#ffffff|52
+УТК Кахамарка|UTC|Эктор Чумпитас|15000|#e2001a|#ffffff|52
+Лос Чанкас|CHA|Лос Чанкас|10000|#e2001a|#002d62|52
+Спорт Бойз|SBO|Мигель Грау|17000|#ff69b4|#000000|53
+Унион Комерсио|UCO|Торибио Ариас|12000|#00843d|#ffffff|51
+Карлос Мануччи|MAN|Мансиче|25036|#002d62|#ffffff|52
+Сесар Вальехо|UCV|Мансиче|25036|#e2001a|#002d62|52`,
+CAN1:`Кавалри|CAV|ATCO Филд|6000|#e2001a|#00843d|53
+Форж|FOR|Тим Хортонс Филд|23218|#fd8f1e|#000000|53
+Атлетико Оттава|ATO|ТД Плейс|24000|#e2001a|#ffffff|52
+Пасифик|PAC|Вестхиллз|6000|#7a003c|#00a3e0|50
+Ванкувер ФК|VFC|Уиллоубрук|6560|#002d62|#000000|49
+Йорк Юнайтед|YOR|Йорк Лайонс|4000|#002d62|#000000|49
+Галифакс Уондерерс|HFX|Уондерерс Граунд|7500|#002d62|#ffffff|49
+Валор|VAL|Принстон Уэлльс|7200|#e2001a|#000000|48`,
+IRN1:`Персеполис|PER|Азади|78116|#e2001a|#ffffff|63
+Эстегляль|EST|Азади|78116|#002d62|#ffffff|62
+Сепахан|SEP|Нагш-э Джахан|75000|#fd8f1e|#000000|62
+Трактор|TRA|Ядегар-э Эмам|66833|#e2001a|#ffffff|62
+Фулад|FOO|Фулад Арена|30655|#e2001a|#fbe122|57
+Голь-Гохар|GOL|Имам Али|8000|#e2001a|#000000|56
+Малаван|MAL|Сирус Гаеммаги|9000|#e2001a|#ffffff|55
+Зоб Ахан|ZOB|Фулад Шахр|15000|#00843d|#ffffff|55
+Эстегляль Хузестан|ESK|Гадир|38900|#002d62|#ffffff|53
+Шамс Азар|SHA|Сарданар|6000|#fbe122|#002d62|54
+Хейбар|KHE|Тахти Хорремабад|15000|#00843d|#ffffff|53
+Алюминиум Арак|ALU|Имам Хомейни|15000|#000000|#ffffff|54
+Мес Рафсанджан|MES|Шохада Мес|5000|#fd8f1e|#000000|53
+Чадормалу|CHA|Ардакан|5000|#002d62|#fbe122|52
+Нассаджи|NAS|Ватани Арена|15000|#e2001a|#000000|53
+Хавадар|HAV|Шахид Дастгерди|8250|#00a3e0|#ffffff|51`,
+IND1:`Мохун Баган|MBS|Солт Лейк|85000|#7a003c|#00843d|56
+Ист Бенгал|EBE|Солт Лейк|85000|#e2001a|#fbe122|53
+Мумбаи Сити|MCF|Мумбаи Футбол Арена|7500|#00a3e0|#fd8f1e|54
+Бенгалуру|BFC|Шри Кантирава|25810|#002d62|#e2001a|53
+Гоа|GOA|Фаторда|19000|#fd8f1e|#002d62|53
+Керала Бластерс|KBF|Джавахарлал Неру, Кочи|41000|#fbe122|#002d62|52
+Ченнайин|CHE|Марина Арена|40000|#002d62|#fbe122|50
+Одиша|ODI|Калинга|15000|#7a003c|#fbe122|51
+Джамшедпур|JFC|Джей-Ар-Ди Тата|24424|#e2001a|#002d62|50
+Норт-Ист Юнайтед|NEU|Индира Ганди|25000|#e2001a|#000000|51
+Панджаб|PUN|Джавахарлал Неру, Дели|60000|#e2001a|#ffffff|49
+Хайдарабад|HYD|Гачибоули|30000|#fbe122|#000000|48
+Мохаммедан|MSC|Кишоре Бхарати|12000|#000000|#ffffff|48`
+});
+
 /* ================= СТРАНЫ, ЛИГИ ================= */
 const S4=['UCL','UCL','UCL','UCL','UEL','UEL','UECLQ'],SQ2=['UCLQ','UCLQ','UELQ','UECLQ','UECLQ'],SQ1=['UCLQ','UELQ','UECLQ','UECLQ'],SQ0=['UCLQ','UECLQ','UECLQ','UECLQ'];
 const CTY={
-ENG:{n:'Англия',d:['АПЛ','Чемпионшип','Лига 1'],fin:[1.4,.55,.22],sl:S4,down:3,po:0},
+ENG:{n:'Англия',d:['АПЛ','Чемпионшип','Лига 1','Лига 2'],fin:[1.4,.55,.22,.25],sl:S4,down:[3,3,4],po:0},
 ESP:{n:'Испания',d:['Ла Лига','Сегунда'],fin:[1,.4],sl:S4,down:3,po:0},
 ITA:{n:'Италия',d:['Серия A','Серия B'],fin:[1,.4],sl:S4,down:3,po:0},
 GER:{n:'Германия',d:['Бундеслига','2. Бундеслига','3. Лига'],fin:[1.05,.45,.18],sl:S4,down:2,po:1},
-FRA:{n:'Франция',d:['Лига 1','Лига 2'],fin:[.9,.35],sl:['UCL','UCL','UCL','UCLQ','UEL','UECLQ'],down:2,po:1},
+FRA:{n:'Франция',d:['Лига 1','Лига 2','Насьональ'],fin:[.9,.35,.1],sl:['UCL','UCL','UCL','UCLQ','UEL','UECLQ'],down:[2,3],po:[1,0]},
 POR:{n:'Португалия',d:['Лига Португал','Лига Португал 2'],fin:[.65,.18],sl:['UCL','UCLQ','UEL','UELQ','UECLQ'],down:2,po:1},
 NED:{n:'Нидерланды',d:['Эредивизи','Эрстедивизи'],fin:[.6,.18],sl:['UCL','UCLQ','UEL','UELQ','UECLQ'],down:2,po:1},
 BEL:{n:'Бельгия',d:['Про-лига','Челленджер Про-лига'],fin:[.55,.16],sl:['UCL','UCLQ','UELQ','UECLQ','UECLQ'],down:2,po:0},
-SCO:{n:'Шотландия',d:['Премьершип','Чемпионшип'],fin:[.55,.12],sl:['UCL','UCLQ','UEL','UECLQ','UECLQ'],down:1,po:1},
+SCO:{n:'Шотландия',d:['Премьершип','Чемпионшип','Лига 1'],fin:[.55,.12,.04],sl:['UCL','UCLQ','UEL','UECLQ','UECLQ'],down:1,po:1},
 TUR:{n:'Турция',d:['Суперлига','Первая лига'],fin:[.85,.25],sl:SQ2,down:3,po:0},
-AUT:{n:'Австрия',d:['Бундеслига'],fin:[.45],sl:SQ2},
-SUI:{n:'Швейцария',d:['Суперлига'],fin:[.6],sl:SQ2},
+AUT:{n:'Австрия',d:['Бундеслига','2. Лига'],fin:[.45,.09],sl:SQ2,down:1,po:0},
+SUI:{n:'Швейцария',d:['Суперлига','Челлендж-лига'],fin:[.6,.1],sl:SQ2,down:1,po:1},
 CZE:{n:'Чехия',d:['Первая лига'],fin:[.4],sl:SQ2},
 GRE:{n:'Греция',d:['Суперлига'],fin:[.5],sl:SQ1},
 UKR:{n:'Украина',d:['Премьер-лига'],fin:[.4],sl:SQ1},
-DEN:{n:'Дания',d:['Суперлига'],fin:[.45],sl:SQ1},
+DEN:{n:'Дания',d:['Суперлига','Первый дивизион'],fin:[.45,.09],sl:SQ1,down:2,po:0},
 CRO:{n:'Хорватия',d:['HNL'],fin:[.35],sl:SQ1},
 SRB:{n:'Сербия',d:['Суперлига'],fin:[.35],sl:SQ1},
-POL:{n:'Польша',d:['Экстракласа'],fin:[.45],sl:SQ0},
-NOR:{n:'Норвегия',d:['Элитсерия'],fin:[.45],sl:SQ0},
-SWE:{n:'Швеция',d:['Аллсвенскан'],fin:[.45],sl:SQ0},
+POL:{n:'Польша',d:['Экстракласа','Первая лига'],fin:[.45,.1],sl:SQ0,down:3,po:0},
+NOR:{n:'Норвегия',d:['Элитсерия','ОБОС-лига'],fin:[.45,.1],sl:SQ0,down:2,po:1},
+SWE:{n:'Швеция',d:['Аллсвенскан','Суперэттан'],fin:[.45,.1],sl:SQ0,down:2,po:1},
 RUS:{n:'Россия',d:['РПЛ','Первая лига'],fin:[.8,.4],sl:[],down:2,po:1,ban:1},
 KAZ:{n:'Казахстан',d:['Премьер-лига','Первая лига'],fin:[.8,.45],sl:SQ0,down:2,po:0},
 KSA:{n:'Саудовская Аравия',d:['Про-лига'],fin:[2.2],sl:[],afc:1},
@@ -1348,7 +1842,7 @@ CYP:{n:'Кипр',d:['Первый дивизион'],fin:[.38],sl:SQ0},
 BUL:{n:'Болгария',d:['Первая лига'],fin:[.3],sl:SQ0},
 BRA:{n:'Бразилия',d:['Серия A','Серия B'],fin:[.75,.2],sl:[],afc:1,conf:'КОНМЕБОЛ',down:4,po:0},
 ARG:{n:'Аргентина',d:['Примера'],fin:[.45],sl:[],afc:1,conf:'КОНМЕБОЛ'},
-JPN:{n:'Япония',d:['J1 Лига'],fin:[.55],sl:[],afc:1},
+JPN:{n:'Япония',d:['J1 Лига','J2 Лига'],fin:[.55,.15],sl:[],afc:1,down:3,po:0},
 USA:{n:'США',d:['MLS'],fin:[.95],sl:[],afc:1,conf:'КОНКАКАФ'},
 MEX:{n:'Мексика',d:['Лига MX'],fin:[.6],sl:[],afc:1,conf:'КОНКАКАФ'},
 KOR:{n:'Южная Корея',d:['K Лига 1'],fin:[.4],sl:[],afc:1},
@@ -1358,7 +1852,13 @@ SVN:{n:'Словения',d:['ПрваЛига'],fin:[.22],sl:SQ0},
 AZE:{n:'Азербайджан',d:['Премьер-лига'],fin:[.3],sl:SQ0},
 UZB:{n:'Узбекистан',d:['Суперлига'],fin:[.3],sl:[],afc:1},
 QAT:{n:'Катар',d:['Старс-лига'],fin:[1.1],sl:[],afc:1},
-UAE:{n:'ОАЭ',d:['Про-лига'],fin:[.9],sl:[],afc:1}};
+UAE:{n:'ОАЭ',d:['Про-лига'],fin:[.9],sl:[],afc:1},
+IRL:{n:'Ирландия',d:['Премьер-дивизион'],fin:[.12],sl:SQ0},NIR:{n:'Северная Ирландия',d:['Премьершип'],fin:[.07],sl:SQ0},FIN:{n:'Финляндия',d:['Вейккауслига'],fin:[.14],sl:SQ0},ISL:{n:'Исландия',d:['Бести-дейлд'],fin:[.07],sl:SQ0},
+GEO:{n:'Грузия',d:['Эровнули-лига'],fin:[.12],sl:SQ0},ARM:{n:'Армения',d:['Премьер-лига'],fin:[.1],sl:SQ0},BLR:{n:'Беларусь',d:['Высшая лига'],fin:[.14],sl:SQ0},LAT:{n:'Латвия',d:['Высшая лига'],fin:[.07],sl:SQ0},LTU:{n:'Литва',d:['А-лига'],fin:[.07],sl:SQ0},EST:{n:'Эстония',d:['Мейстрилига'],fin:[.06],sl:SQ0},
+BIH:{n:'Босния и Герцеговина',d:['Премьер-лига'],fin:[.1],sl:SQ0},ALB:{n:'Албания',d:['Суперлига'],fin:[.08],sl:SQ0},MDA:{n:'Молдова',d:['Суперлига'],fin:[.08],sl:SQ0},MNE:{n:'Черногория',d:['Первая лига'],fin:[.06],sl:SQ0},
+CHN:{n:'Китай',d:['Суперлига'],fin:[.75],sl:[],afc:1},EGY:{n:'Египет',d:['Премьер-лига'],fin:[.35],sl:[],afc:1,conf:'КАФ'},MAR:{n:'Марокко',d:['Ботола Про'],fin:[.3],sl:[],afc:1,conf:'КАФ'},RSA:{n:'ЮАР',d:['Премьер-лига'],fin:[.35],sl:[],afc:1,conf:'КАФ'},
+CHI:{n:'Чили',d:['Примера'],fin:[.3],sl:[],afc:1,conf:'КОНМЕБОЛ'},COL:{n:'Колумбия',d:['Примера А'],fin:[.35],sl:[],afc:1,conf:'КОНМЕБОЛ'},URU:{n:'Уругвай',d:['Примера'],fin:[.3],sl:[],afc:1,conf:'КОНМЕБОЛ'},ECU:{n:'Эквадор',d:['Лига Про'],fin:[.3],sl:[],afc:1,conf:'КОНМЕБОЛ'},PER:{n:'Перу',d:['Лига 1'],fin:[.25],sl:[],afc:1,conf:'КОНМЕБОЛ'},
+CAN:{n:'Канада',d:['Канадская премьер-лига'],fin:[.1],sl:[],afc:1,conf:'КОНКАКАФ'},IRN:{n:'Иран',d:['Про-лига Персидского залива'],fin:[.3],sl:[],afc:1},IND:{n:'Индия',d:['Индийская суперлига'],fin:[.25],sl:[],afc:1}};
 const COMPS={UCL:'Лига чемпионов',UEL:'Лига Европы',UECL:'Лига конференций'};
 const CL=[];
 for(const k in DATA)DATA[k].trim().split('\n').forEach(l=>{const a=l.split('|');CL.push({n:a[0],s:a[1],st:a[2],cap:+a[3],c1:a[4],c2:a[5],r0:+a[6],cty:k[0]==='X'?k.slice(1,4):k.slice(0,3),home:k})});
@@ -1509,8 +2009,8 @@ function endLeagues(){const yl=seasonLbl(S.year);
   (S.hon[o[0]]=S.hon[o[0]]||[]).push(`Чемпион: ${CTY[c.cty].d[+d.slice(3)-1]} ${yl}`);if(d.endsWith('1'))news(`${CTY[c.cty].n}: чемпион сезона ${yl} — «${o[0]}».`);
   const exp=S.dv[d].slice().sort((a,b)=>S.cr[b]-S.cr[a]);o.forEach((n,i)=>{const e=exp.indexOf(n);S.cr[n]=clamp(S.cr[n]+(e-i)*.18+(CLUB[n].r0-S.cr[n])*.06,40,97)})}
  S.moves=[];
- for(const c in CTY){const C=CTY[c];for(let t=1;t<C.d.length;t++){const A=c+t,B=c+(t+1),top=S.last[A],bot=S.last[B];if(!top||!bot)continue;let dn=top.slice(-C.down),up=bot.slice(0,C.down);
-  if(C.po){const M={};const x=playTie(top[top.length-C.down-1],bot[C.down],M,'PO');if(x.w===x.b){dn.push(x.a);up.push(x.b)}news(`${C.n}: стыковые матчи — «${x.a}» ${x.ga}:${x.gb} «${x.b}». ${x.w===x.a?`«${x.a}» сохранил место`:`«${x.b}» вышел в ${C.d[t-1]}`}.`)}
+ for(const c in CTY){const C=CTY[c];for(let t=1;t<C.d.length;t++){const A=c+t,B=c+(t+1),top=S.last[A],bot=S.last[B];if(!top||!bot)continue;const DN=Array.isArray(C.down)?C.down[t-1]:C.down,PO=Array.isArray(C.po)?C.po[t-1]:C.po;if(!DN)continue;let dn=top.slice(-DN),up=bot.slice(0,DN);
+  if(PO&&top.length>DN&&bot.length>DN){const M={};const x=playTie(top[top.length-DN-1],bot[DN],M,'PO');if(x.w===x.b){dn.push(x.a);up.push(x.b)}news(`${C.n}: стыковые матчи — «${x.a}» ${x.ga}:${x.gb} «${x.b}». ${x.w===x.a?`«${x.a}» сохранил место`:`«${x.b}» вышел в ${C.d[t-1]}`}.`)}
   S.dv[A]=S.dv[A].filter(n=>!dn.includes(n)).concat(up);S.dv[B]=S.dv[B].filter(n=>!up.includes(n)).concat(dn);
   dn.forEach(n=>{S.cd[n]=B;S.cr[n]=clamp(S.cr[n]-2.5,40,97);(S.hon[n]=S.hon[n]||[]);S.moves.push([n,-1])});
   up.forEach(n=>{S.cd[n]=A;S.cr[n]=clamp(S.cr[n]+2,40,97);(S.hon[n]=S.hon[n]||[]).push(`Выход в ${C.d[t-1]} ${yl}`);S.moves.push([n,1])});
@@ -1560,7 +2060,7 @@ function renderStart(){$('#app').innerHTML=`<div class="startbg" style="backgrou
  <p class="mut" style="text-align:center;margin:0">Стань топ-агентом: находи таланты, веди переговоры с клубами и строй агентскую империю.</p>${menuHtml()}${readMeta(AUTO)?'<div class="mut" style="font-size:13px">Новая карьера заменит автосохранение. Чтобы не потерять текущую, сохраните её в слот через меню сохранений.</div>':''}
  <label for="agency" class="mut">Название агентской компании</label><input type="text" id="agency" maxlength="32" value="Star Sports Management">
  <label for="aname" class="mut">Имя агента</label><input type="text" id="aname" maxlength="24" value="Скотт Бейли">
- <div class="row"><div style="flex:1"><label for="aage" class="mut">Возраст</label><input type="number" id="aage" min="18" max="75" value="30" style="width:100%;font:16px Barlow;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px"></div>
+ <div class="row"><div style="flex:1"><label for="aage" class="mut">Возраст</label><input type="number" id="aage" min="18" max="75" value="30" style="width:100%;font:16px Barlow,system-ui,-apple-system,Roboto,sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px"></div>
  <div style="flex:2"><label for="acty" class="mut">Страна <span id="aflag">${flag('KAZ',24)}</span></label><select id="acty" style="width:100%">${Object.keys(NATF).sort().map(n=>`<option ${n==='Казахстан'?'selected':''}>${n}</option>`).join('')}</select></div></div>
  <div class="row"><div style="flex:1"><label for="ayear" class="mut">Начало карьеры</label><select id="ayear" style="width:100%">${[2020,2021,2022,2023,2024,2025,2026,2027,2028,2030].map(y=>`<option value="${y}" ${y===2024?'selected':''}>${seasonLbl(y)}${[2020,2024,2025].includes(y)?' · реальные составы':' · смоделированная история'}</option>`).join('')}</select></div>
  <div style="flex:1"><label for="alen" class="mut">Длительность карьеры</label><select id="alen" style="width:100%"><option value="10">10 сезонов</option><option value="20">20 сезонов</option><option value="0" selected>Без ограничений</option></select></div></div>
@@ -1604,7 +2104,8 @@ function leagueTable(rows,tb,zone,clickable=true){const mine=mineSet();
  return`<div class="scroll"><table class="lt"><thead><tr><th class="n">#</th><th>Клуб</th><th class="n">И</th><th class="n">В</th><th class="n">Н</th><th class="n">П</th><th class="n">Мячи</th><th class="n">О</th><th>Форма</th></tr></thead><tbody>${rows.map((n,i)=>{const r=tb[n],c=CLUB[n];
  return`<tr class="${zone(i,rows.length)} ${mine.has(n)?'mine':''} ${clickable?'click':''}" data-club="${esc(n)}"><td class="n">${i+1}</td><td class="club"><div class="cl">${badge(c,20)}${esc(n)}</div></td><td class="n">${r.p}</td><td class="n">${r.w}</td><td class="n">${r.d}</td><td class="n">${r.l}</td><td class="n">${r.f}:${r.a}</td><td class="n"><b>${r.pts}</b></td><td>${r.fm.map(x=>`<span class="res ${x}">${x==='W'?'В':x==='D'?'Н':'П'}</span>`).join(' ')}</td></tr>`}).join('')}</tbody></table></div>`}
 function vTables(){const C=CTY[S.tc],d=S.tc+S.td,o=sortT(S.tb[d]),T1=S.td===1;const zs=i=>{const s=(C.sl||[])[i];return s?(s.startsWith('UCL')?'z1':s.startsWith('UEL')?'z2':'z3')+(s.endsWith('Q')?' zq':''):''};
- const low=C.d.length>S.td,zone=(i,n)=>T1?(zs(i)||(low&&i>=n-C.down?'zr':low&&C.po&&i===n-C.down-1?'zp':'')):(i<C.down?'zu':C.po&&i===C.down?'zp':low&&i>=n-C.down?'zr':low&&C.po&&i===n-C.down-1?'zp':'');
+ const tv=(v,t)=>Array.isArray(v)?(v[t-1]||0):(v||0),Dr=tv(C.down,S.td),Pr=tv(C.po,S.td),Du=tv(C.down,S.td-1),Pu=tv(C.po,S.td-1);
+ const low=C.d.length>S.td,zone=(i,n)=>T1?(zs(i)||(low&&i>=n-Dr?'zr':low&&Pr&&i===n-Dr-1?'zp':'')):(i<Du?'zu':Pu&&i===Du?'zp':low&&i>=n-Dr?'zr':low&&Pr&&i===n-Dr-1?'zp':'');
  return`<div class="row" style="margin-bottom:10px"><select id="tcsel" aria-label="Страна">${Object.entries(CTY).map(([k,v])=>`<option value="${k}" ${S.tc===k?'selected':''}>${v.n}</option>`).join('')}</select>
  ${C.d.map((x,i)=>`<button class="chip ${S.td===i+1?'on':''}" data-td="${i+1}">${flag(S.tc,18)} ${x}</button>`).join('')}</div>
  <div class="mut">Тур ${S.pl[d]} из ${roundsOf(d)} · сезон ${seasonLbl(S.year)}${C.ban?' · российские клубы отстранены от турниров УЕФА':''}${C.afc?` · клубы выступают в турнирах ${C.conf||'АФК'} (не моделируются)`:''}</div>
@@ -2152,9 +2653,9 @@ function weekWithSound(){const _mi=mIdx(S.week),_yy=S.year;const ids0=new Set(S.
   const nr=S.offers.filter(o=>!ids0.has(o.id)&&o.type==='renew');if(nr.length&&!$('#modal').classList.contains('on'))setTimeout(()=>renewPrompt(nr),600)},380)}
 
 // сжатие сохранений (LZW, безопасные для localStorage символы)
-function lzc(s){const u=[...new Set(s.split(''))],d=new Map(u.map((c,i)=>[c,i]));let n=u.length;const o=[String.fromCharCode(32+(u.length>>8),32+(u.length&255))];
- u.forEach(c=>{const x=c.charCodeAt(0);o.push(String.fromCharCode(32+(x>>8),32+(x&255)))});let w='';
- for(let i=0;i<s.length;i++){const c=s[i],wc=w+c;if(d.has(wc)){w=wc;continue}o.push(String.fromCharCode(32+d.get(w)));if(n<32700)d.set(wc,n++);w=c}if(w)o.push(String.fromCharCode(32+d.get(w)));return'LZ1:'+o.join('')}
+function lzc(s){const u=[...new Set(s.split(''))],sg=new Map(u.map((c,i)=>[c.charCodeAt(0),i])),d=new Map();let n=u.length;const o=[String.fromCharCode(32+(u.length>>8),32+(u.length&255))];
+ u.forEach(c=>{const x=c.charCodeAt(0);o.push(String.fromCharCode(32+(x>>8),32+(x&255)))});const L=s.length;if(!L)return'LZ1:'+o.join('');let w=sg.get(s.charCodeAt(0));
+ for(let i=1;i<L;i++){const cc=s.charCodeAt(i),key=w*65536+cc,v=d.get(key);if(v!==undefined){w=v;continue}o.push(String.fromCharCode(32+w));if(n<32700)d.set(key,n++);w=sg.get(cc)}o.push(String.fromCharCode(32+w));return'LZ1:'+o.join('')}
 function lzd(t){if(!t||!t.startsWith('LZ1:'))return t;t=t.slice(4);const q=i=>t.charCodeAt(i)-32;let k=(q(0)<<8)|q(1),p=2;const D=[];for(let i=0;i<k;i++){D.push(String.fromCharCode((q(p)<<8)|q(p+1)));p+=2}
  let n=D.length;if(p>=t.length)return'';let w=D[q(p++)];const o=[w];for(;p<t.length;p++){const c=q(p);let e;if(c<D.length)e=D[c];else if(c===D.length)e=w+w[0];else return null;o.push(e);if(n<32700){D.push(w+e[0]);n++}w=e}return o.join('')}
 /* ================= СОХРАНЕНИЯ ================= */
@@ -2183,7 +2684,7 @@ function openSaves(confirm){const am=readMeta(AUTO),inGame=!!S;
  ${inGame?`<h3 style="margin-top:10px">Перенос на другое устройство</h3><div class="row"><button class="b alt" data-exp="1">Скачать файл</button><button class="b alt" data-copy="1">Скопировать код</button></div>
  <div class="mut" style="font-size:13px">Если скачивание не сработало (например, внутри Claude), используйте «Скопировать код» и вставьте его в игру на другом устройстве.</div>`:''}
  <div class="row"><button class="b alt" data-impopen="1">Импорт</button>${inGame?'<button class="b alt" data-menu="1">Выйти в главное меню</button>':''}<button class="b" data-mclose="1">Закрыть</button></div>`)}
-function openImport(){modal(`<h2>Импорт сохранения</h2><label class="mut" for="impf">Файл сохранения (.json)</label><input type="file" id="impf" accept=".json,application/json,text/plain" style="font:15px Barlow">
+function openImport(){modal(`<h2>Импорт сохранения</h2><label class="mut" for="impf">Файл сохранения (.json)</label><input type="file" id="impf" accept=".json,application/json,text/plain" style="font:15px Barlow,system-ui,-apple-system,Roboto,sans-serif">
  <label class="mut" for="impt">или вставьте код сохранения</label><textarea id="impt" rows="5" style="width:100%;font:13px monospace;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px"></textarea>
  <div class="row"><button class="b gold" data-imp="1">Загрузить из кода</button><button class="b alt" data-mclose="1">Отмена</button></div><div id="imperr" class="mut" style="color:var(--red)"></div>`)}
 function encodeSave(){const j=JSON.stringify(S);return'AF1:'+btoa(unescape(encodeURIComponent(j)))}
@@ -3779,7 +4280,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-newsall]')){S.n
 function hd(el){const h=el.matches&&el.matches('h1,h2,h3')?el:el.querySelector&&el.querySelector('h1,h2,h3');return h?h.textContent.trim():''}
 function secSplit(root,items,rules,def,cur){let last=def;items.forEach(el=>{let s=null;const t=hd(el);if(t){for(const[re,sec]of rules)if(re.test(t)){s=sec;break}if(!s)s=def}else{const ex=rules.find(([re])=>re.test(el.className||''));s=ex?ex[1]:last}last=s;el.dataset.sec=s;el.classList.toggle('sechide',s!==cur&&s!=='*')})}
 const SSEC=[['Обзор','📋'],['Развитие','📈'],['Матчи','⚽'],['Карьера','🗂️'],['Сборная','🌍'],['Медиа','📣']];
-const SRULE=[[/^Контракт|^Состояние|^Чемпионат|^Интерес|^Действия|^Бонусы|^Тренер|^phead/,'Обзор'],[/Характеристики|Раскрытие|Программы|Аналитик|Прогресс рейтинга|^Навыки/,'Развитие'],[/трансляции|Последние матчи|травм/,'Матчи'],[/История переходов|История карьеры|Трофеи|Достижения/,'Карьера'],[/^Сборная/,'Сборная'],[/Пресса|Медиа/,'Медиа']];
+const SRULE=[[/^Контракт|^Состояние|^Чемпионат|^Сезон |^Интерес|^Действия|^Бонусы|^Тренер|^phead/,'Обзор'],[/Характеристики|Раскрытие|Программы|Аналитик|Прогресс рейтинга|^Навыки/,'Развитие'],[/трансляции|Последние матчи|травм/,'Матчи'],[/История переходов|История карьеры|Трофеи|Достижения/,'Карьера'],[/^Сборная/,'Сборная'],[/Пресса|Медиа/,'Медиа']];
 sheetJump=function(){const sh=document.querySelector('#sheet .sheet');if(!sh)return;const pid=$('#sheet').dataset.pid,p=S.clients.find(x=>x.id===pid);sh.querySelectorAll('.qjump').forEach(x=>x.remove());
  const items=[];[...sh.children].forEach(c=>{if(c.classList.contains('sheetbar')||c.classList.contains('phead'))return;if(c.classList.contains('grid'))[...c.children].forEach(x=>items.push(x));else items.push(c)});
  const cur=S.ssec&&SSEC.some(s=>s[0]===S.ssec)?S.ssec:'Обзор';secSplit(sh,items,SRULE,'Обзор',cur);
@@ -3830,6 +4331,240 @@ function agRiv2(){const rk=agRank(),top=rk.slice(0,3),me=rk.findIndex(x=>x.me);c
  <div class="mut" style="font-size:12.5px;margin-top:8px">Переманено у вас: ${S.lostTo||0}. Конкуренты охотятся за клиентами с низким доверием — пиар-менеджер и разумная комиссия защищают.</div>`}
 function agConn2(){const C=S.conn||[];const IC={'тренер':'📋','спортивный директор':'💼','скаут':'🔭','эксперт на ТВ':'🎙️'};return C.length?`<div class="floor">${C.map(c=>`<div class="desk"><div class="dav">${face({id:c.av||c.n,name:c.n,nat:c.nat,age:40,club:c.club},60)}<span class="dlv">${IC[c.role]||'🤝'}</span></div><b>${esc(c.n)}</b><span class="mut">${esc(c.role)}</span>${c.club?`<span class="cl" style="justify-content:center">${badge(CLUB[c.club],16)} ${esc(c.club)}</span>`:''}<small>${c.role==='скаут'?'присылает молодые таланты':c.role==='эксперт на ТВ'?'поднимает репутацию':'клуб охотнее берёт ваших игроков'}</small></div>`).join('')}</div>`:'<div class="card"><div class="mut">Пока никого. Когда клиенты завершают карьеру, они становятся тренерами, директорами, скаутами или экспертами и помогают агентству.</div></div>'}
 function agAch2(){const A=S.ach||{},E=Object.entries(ACH),n=Object.keys(A).filter(k=>ACH[k]).length;return`<div class="achp"><span>Открыто ${n} из ${E.length}</span><span class="hp"><i style="width:${n/E.length*100}%"></i></span></div><div class="cab">${E.map(([k,[i,t,d]])=>`<div class="tro ${A[k]?'on':''}" title="${esc(d)}"><span class="ti">${A[k]?i:'🔒'}</span><b>${t}</b><small>${A[k]?seasonLbl(A[k].y):esc(d)}</small></div>`).join('')}</div>`}
+
+// v34: club executives named by league/country (realism)
+const EXEC_FOR={ENG:[.3,['Испания','Италия','Германия','Нидерланды','Португалия','Франция','США']],KSA:[.45,['Испания','Португалия','Италия','Англия','Франция']],QAT:[.45,['Испания','Португалия','Франция','Нидерланды']],UAE:[.45,['Испания','Португалия','Англия','Нидерланды']],USA:[.3,['Англия','Германия','Испания','Аргентина']],FRA:[.15,['Испания','Италия','Португалия']],GER:[.1,['Австрия','Швейцария','Нидерланды']],ITA:[.08,['Испания','Португалия']],ESP:[.05,['Португалия','Аргентина']],AUT:[.25,['Германия']],SUI:[.2,['Германия','Франция','Италия']],BEL:[.25,['Нидерланды','Франция','Англия']],MEX:[.15,['Аргентина','Испания']],AUS:[.2,['Англия','Шотландия']],JPN:[.05,['Бразилия']],KOR:[.05,['Германия']],CYP:[.3,['Греция','Англия']],GRE:[.15,['Португалия','Испания']],TUR:[.15,['Германия','Португалия','Нидерланды']],RUS:[.05,['Сербия']],KAZ:[.1,['Россия']],UZB:[.1,['Россия']],AZE:[.1,['Турция','Россия']]};
+const EXEC_ROLES={'спортивный директор':'sd','директор по трансферам':'td','генеральный менеджер':'gm','главный скаут':'cs'};
+function execNames(nat){const N=NATS.find(x=>x[0]===nat);return N?[N[1],N[2]]:XN[nat]||null}
+function execOf(cn,role){const c=CLUB[cn];const home=c?(C2N[c.cty]||'Англия'):'Англия';const h=hash('ex'+role+cn);
+ let nat=home;if(role!=='sd'){const f=c&&EXEC_FOR[c.cty];if(f&&(h%1000)/1000<f[0])nat=f[1][(h>>>7)%f[1].length]}
+ let L=execNames(nat);if(!L){nat='Англия';L=execNames(nat)}
+ const name=role==='sd'?clubDirector(cn):L[0][hash('f'+role+cn+'#')%L[0].length]+' '+L[1][hash('#'+cn+'l'+role)%L[1].length];return {name,nat}}
+function clubRep(cn,title){return execOf(cn,EXEC_ROLES[title]||'td')}
+{const _mk=mkOffer;mkOffer=function(p,c,...a){const n=S.offers.length;const r=_mk(p,c,...a);if(S.offers.length>n){const o=S.offers[S.offers.length-1];const e=clubRep(o.club,o.title);o.rep=e.name;o.repNat=e.nat}return r}}
+// migrate old offers that still carry generic names
+function fixReps(){(S.offers||[]).forEach(o=>{if(o.repNat||!CLUB[o.club])return;if(RN.includes(o.rep)){const e=clubRep(o.club,o.title);o.rep=e.name;o.repNat=e.nat}else o.repNat=C2N[CLUB[o.club].cty]||'Англия'})}
+{const _r=render;render=function(...a){try{fixReps()}catch(e){}return _r.apply(this,a)}}
+repSvg=function(){try{if(typeof N==='undefined'||!N||!N.c)return'';const c=N.c,r=N.o&&N.o.rep||clubDirector(c.n);return face({id:'rep'+c.n+r,name:r,nat:N.o&&N.o.repNat||C2N[c.cty]||'Англия',age:47,club:c.n},130).replace('<svg ','<svg x="785" y="172" ')}catch(e){return''}};
+
+// v35: compact clients views (list + cards), sorting, compact mobile header
+const CSORT=[['ovr','Рейтинг',p=>-OV(p)],['pot','Потенциал',p=>-p.pot],['val','Стоимость',p=>-value(p)],['age','Возраст',p=>p.age],['ctr','Контракт',p=>p.contract?p.contract.years:-1],['mor','Настроение',p=>p.morale]];
+function cSorted(){const s=CSORT.find(x=>x[0]===S.csort)||CSORT[0];return S.clients.slice().sort((a,b)=>s[2](a)-s[2](b))}
+function cHead(view){const tot=S.clients.reduce((a,p)=>a+value(p),0),inj=S.clients.filter(p=>p.injured).length,offs=S.offers.filter(o=>S.clients.some(p=>p.id===o.pid)).length;
+ return`<div class="chd"><div class="row sp" style="flex-wrap:nowrap;gap:8px"><h2 style="margin:0">Мои клиенты <span class="mut" style="font-size:.6em">${S.clients.length}/${cap()}</span></h2><div class="seg"><button class="${view==='table'?'on':''}" data-cv="table" aria-label="Список">☰ Список</button><button class="${view==='cards'?'on':''}" data-cv="cards" aria-label="Карточки">▦ Карточки</button></div></div>
+ <div class="csum"><span>💰 <b>${eur(tot)}</b> общая стоимость</span>${offs?`<span class="y">📨 <b>${offs}</b> пред.</span>`:''}${inj?`<span class="r">🩹 <b>${inj}</b> травм.</span>`:''}</div>
+ <div class="csort"><span class="mut">Сортировка:</span>${CSORT.map(([k,t])=>`<button class="chip ${(S.csort||'ovr')===k?'on':''}" data-csort="${k}">${t}</button>`).join('')}</div></div>`}
+function cTags(p){const offs=S.offers.filter(o=>o.pid===p.id).length;return(p.injured?`<span class="tag r">🩹 ${p.injured} нед.</span>`:'')+(offs?`<span class="tag y">📨 ${offs}</span>`:'')+(p.pend?'<span class="tag b">💬 ждёт ответа</span>':'')+(p.loan?'<span class="tag">аренда</span>':'')+(p.contract&&p.contract.years<=1?'<span class="tag y">⏳ контракт</span>':'')}
+function moodCol(v){return v>55?'var(--ok)':v>35?'var(--acc)':'var(--red)'}
+function cMeter(ic,v,lbl){return`<span class="cm" title="${lbl}: ${Math.round(v)}">${ic}<i><u style="width:${Math.max(4,Math.min(100,v))}%;background:${moodCol(v)}"></u></i><b style="color:${moodCol(v)}">${Math.round(v)}</b></span>`}
+function cRow(p){const k=p.contract,c=CLUB[p.club],pl=c?posOf(c.n).split(' ')[0]:'';
+ return`<div class="crow click" data-open="${p.id}"><div class="cav">${face(p,44)}<span class="ovr${ovrCls(OV(p))} cov">${OV(p)}</span></div>
+ <div class="cmain"><div class="cl1"><b class="cnm">${esc(p.name)}</b><span class="cpot">→${p.pot}</span></div>
+ <div class="cl2 mut">${p.pos} · ${flag(NATF[p.nat],14)} ${p.age} л. · ${badge(c,14)} <span class="cclub">${p.club?esc(p.club):'Свободный агент'}</span>${pl?` · ${pl} м.`:''}</div>
+ <div class="cl3"><span class="cw">${k?eur(k.wage)+'/н':'—'}</span><span class="cw">${k?yrs(k.years):'нет контр.'}</span>${cMeter('🙂',p.morale,'Настроение')}${cMeter('🤝',p.trust,'Доверие')}</div>
+ ${cTags(p)||emoOf(p)?`<div class="cl4">${emoOf(p)?emoTag(p):''}${cTags(p)}</div>`:''}</div></div>`}
+function cCard(p){const k=p.contract,c=CLUB[p.club],pl=c?posOf(c.n).split(' ')[0]:'';
+ return`<div class="card ccard click" data-open="${p.id}"><div class="cch">${face(p,52)}<div class="ovr${ovrCls(OV(p))}" style="width:40px;height:46px;font-size:18px">${OV(p)}<span>${p.pos}</span></div><div class="cchm"><b class="cnm">${esc(p.name)}</b><div class="mut cl2">${flag(NATF[p.nat],14)} ${p.age} л. · потенциал ${p.pot}</div><div class="mut cl2">${badge(c,14)} <span class="cclub">${p.club?esc(p.club)+(p.loan?' (ар.)':''):'Свободный агент'}</span>${pl?` · ${pl} м.`:''}</div></div></div>
+ <div class="ctl"><div><small>Стоимость</small><b>${eur(value(p))}</b></div><div><small>Зарплата</small><b>${k?eur(k.wage):'—'}</b></div><div><small>Контракт</small><b>${k?yrs(k.years):'нет'}</b></div><div><small>Игры · Г · П</small><b>${p.sL.apps} · ${p.sL.g} · ${p.sL.a}</b></div></div>
+ <div class="cl3">${formHtml(p)}${cMeter('🙂',p.morale,'Настроение')}${cMeter('🤝',p.trust,'Доверие')}</div>
+ ${cTags(p)||emoOf(p)?`<div class="cl4">${emoOf(p)?emoTag(p):''}${cTags(p)}</div>`:''}</div>`}
+{const _ct=clientsTable;clientsTable=function(){if(!S.clients.length)return vClients();const L=cSorted();
+ const o=S.clients;S.clients=L;let t;try{t=_ct()}finally{S.clients=o}
+ return cHead('table')+`<div class="clist">${L.map(cRow).join('')}</div><div class="cdesk">${t.replace(/^[\s\S]*?<div class="scroll"/,'<div class="scroll"')}</div>`}}
+{const _vc=vClients;vClients=function(){if(!S.clients.length)return _vc();return cHead('cards')+`<div class="cgrid">${cSorted().map(cCard).join('')}</div>`}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-csort]');if(!b)return;S.csort=b.dataset.csort;render();try{play('click')}catch(x){}});
+// header board: short labels on mobile
+{const _hb=headerBoard;headerBoard=function(){let h=_hb();h=h.replace(/<small>Неделя: ([^<]*)<\/small>/,'<small><span class="dsk">Неделя: $1</span><span class="mob">За неделю</span></small>').replace('<small>Репутация</small>','<small><span class="dsk">Репутация</span><span class="mob">Репут.</span></small>').replace(/(<small><span class="dsk">Репутация<\/span><span class="mob">Репут.<\/span><\/small><div class="num">)(\d+)\/100/,'$1$2<span class="dsk">/100</span>').replace('<small>Трансферное окно</small>','<small><span class="dsk">Трансферное окно</span><span class="mob">Окно</span></small>');return h}}
+
+// v36: club-by-club stats in player card, transfer offers and transfer history
+function parseS(x){if(!x||x==='—')return[0,0,0];const a=String(x).split('/').map(Number);return[a[0]||0,a[1]||0,a[2]||0]}
+function baseClub(n){return String(n||'').replace(/ \(аренда\)$/,'')}
+// totals for a club: past seasons/spells from hist + current spell if still there
+function clubTotals(p,cn,onlySeason){const t={c:cn,apps:0,g:0,a:0,rs:0,n:0};(p.hist||[]).forEach(h=>{if(baseClub(h.c)!==cn)return;if(onlySeason&&h.s!==onlySeason)return;[h.L,h.E,h.C].forEach(v=>{const[a,g,as]=parseS(v);t.apps+=a;t.g+=g;t.a+=as});const ap=parseS(h.L)[0]+parseS(h.E)[0];t.rs+=(+h.avg||0)*ap;t.n+=ap});
+ if(p.club===cn){[p.sL,p.sE,p.sC].forEach(s=>{if(s){t.apps+=s.apps||0;t.g+=s.g||0;t.a+=s.a||0}});[p.sL,p.sE].forEach(s=>{if(s){t.rs+=s.rs||0;t.n+=s.apps||0}})}
+ t.avg=t.n?(t.rs/t.n).toFixed(2):'—';return t}
+function curSpell(p){const t={apps:0,g:0,a:0,rs:0,n:0};[p.sL,p.sE,p.sC].forEach(s=>{if(s){t.apps+=s.apps||0;t.g+=s.g||0;t.a+=s.a||0}});[p.sL,p.sE].forEach(s=>{if(s){t.rs+=s.rs||0;t.n+=s.apps||0}});t.avg=t.n?(t.rs/t.n).toFixed(2):'—';return t}
+const stLine=t=>`${t.apps} игр · ${t.g} г · ${t.a} п${t.avg&&t.avg!=='—'?` · ср. ${t.avg}`:''}`;
+function clubCell(n,sz=18){return`<span class="cl" style="display:inline-flex;align-items:center;gap:6px;min-width:0">${badge(CLUB[baseClub(n)],sz)}<span style="min-width:0;overflow:hidden;text-overflow:ellipsis">${esc(n)}</span></span>`}
+// season card by clubs
+function seasonClubsCard(p){const sl=seasonLbl(S.year);const rows=[];
+ (p.hist||[]).filter(h=>h.s===sl&&h.t==='часть сезона').forEach(h=>{const[la,lg,laa]=parseS(h.L),[ea,eg,eaa]=parseS(h.E),[ca,cg,caa]=parseS(h.C);rows.push({c:h.c,lg:h.lg,apps:la+ea+ca,g:lg+eg+cg,a:laa+eaa+caa,avg:h.avg,old:1})});
+ const cur=curSpell(p);if(p.club)rows.push(Object.assign({c:p.club+(p.loan?' (аренда)':''),lg:CLUB[p.club]?divName(CLUB[p.club]):''},cur));
+ if(!rows.length)return'';
+ return`<div class="card"><h3>Сезон ${sl} по клубам</h3>${rows.map(r=>`<div class="scr${r.old?' old':''}"><div class="scrh">${clubCell(r.c,22)}${r.old?'<span class="tag">ушёл</span>':'<span class="tag g">сейчас</span>'}</div><div class="mut" style="font-size:12px">${esc(r.lg||'')}</div><div class="scrs"><div><small>Матчи</small><b>${r.apps}</b></div><div><small>Голы</small><b>${r.g}</b></div><div><small>Передачи</small><b>${r.a}</b></div><div><small>Ср. оценка</small><b>${r.avg||'—'}</b></div></div></div>`).join('')}
+ ${rows.length>1?`<div class="mut" style="font-size:12.5px;margin-top:6px">Всего за сезон: ${stLine(rows.reduce((t,r)=>({apps:t.apps+r.apps,g:t.g+r.g,a:t.a+r.a}),{apps:0,g:0,a:0}))}</div>`:''}</div>`}
+{const _ex=extraCards;extraCards=function(p){let h='';try{h=seasonClubsCard(p)}catch(e){}return h+_ex(p)}}
+// record stats at the club being left
+{const _cm=careerMove;careerMove=function(p,type,from,to,x={}){let t=null;try{if(from&&to&&to!==from&&['transfer','loan','free','return','buy','expire'].includes(type)){t=clubTotals(p,baseClub(from))}}catch(e){}
+ const r=_cm(p,type,from,to,x);if(t&&p.moves&&p.moves.length){const m=p.moves[p.moves.length-1];m.st={c:baseClub(from),apps:t.apps,g:t.g,a:t.a,avg:t.avg};if(t.apps)try{news(`${p.name} покидает «${baseClub(from)}»: ${t.apps} матчей, ${t.g} голов, ${t.a} передач за клуб.`)}catch(e){}}return r}}
+// transfer history: add column with stats at former club
+{const _mh=movesHtml;movesHtml=function(p){(p.moves||[]).forEach(m=>{if(!m.st&&m.from&&m.to&&m.from!==m.to&&m.type!=='agent'){const t=clubTotals(p,baseClub(m.from));if(p.club===baseClub(m.from)){}m.st={c:baseClub(m.from),apps:t.apps,g:t.g,a:t.a,avg:t.avg,est:1}}});
+ let h=_mh(p);h=h.replace('<th class="n">Рейт.</th></tr>','<th class="n">Рейт.</th><th>Статистика за клуб</th></tr>');
+ const m=(p.moves||[]).slice().reverse();let i=0;h=h.replace(/(<td class="n">\d+<\/td>)<\/tr>/g,(all,td)=>{const x=m[i++];return td+`<td style="white-space:nowrap;font-size:13px">${x&&x.st?`<b>${esc(x.st.c)}</b><div class="mut">${stLine(x.st)}</div>`:'—'}</td></tr>`});return h}}
+// offer card: where he plays now + stats there
+{const _oc=offerCard;offerCard=function(o){let h=_oc(o);const p=S.clients.find(x=>x.id===o.pid);if(!p||!h)return h;const cur=curSpell(p),tot=p.club?clubTotals(p,p.club):null;const sl=seasonLbl(S.year);
+ const prev=(p.hist||[]).filter(x=>x.s===sl&&x.t==='часть сезона').map(x=>`${esc(baseClub(x.c))}: ${stLine({apps:parseS(x.L)[0]+parseS(x.E)[0]+parseS(x.C)[0],g:parseS(x.L)[1]+parseS(x.E)[1]+parseS(x.C)[1],a:parseS(x.L)[2]+parseS(x.E)[2]+parseS(x.C)[2]})}`);
+ const add=`<span>Текущий клуб</span><b style="white-space:normal">${p.club?clubCell(p.club+(p.loan?' (аренда)':''),16):'Свободный агент'}</b>${p.club?`<span>Сезон ${sl} за клуб</span><b style="white-space:normal">${stLine(cur)}</b>${tot&&tot.apps>cur.apps?`<span>Всего за клуб</span><b style="white-space:normal">${stLine(tot)}</b>`:''}`:''}${prev.length?`<span>Ранее в сезоне</span><b style="white-space:normal">${prev.join('<br>')}</b>`:''}`;
+ const pl=`<span>Игрок</span><b style="white-space:normal">${esc(p.name)} <span class="ovr${ovrCls(OV(p))} ovi">${OV(p)}</span><div class="pmeta">${p.pos} · ${flag(NATF[p.nat],14)} ${esc(p.nat)} · ${p.age} ${p.age%10===1&&p.age%100!==11?'год':p.age%10>=2&&p.age%10<=4&&(p.age%100<10||p.age%100>=20)?'года':'лет'} · пот. ${p.pot}</div></b>`;
+ return h.replace(/<span>Игрок<\/span><b>[^]*?<\/b>/,pl+add)}}
+// interest list: add flag + age next to name
+{const _vo2=vOffers;vOffers=function(){let h=_vo2();S.clients.forEach(p=>{h=h.split(`<b>${esc(p.name)}</b> <span class="mut">·`).join(`<b>${esc(p.name)}</b> <span class="mut">${flag(NATF[p.nat],13)} ${p.age} л. ·`)});return h}}
+
+/* ================= v37: НОВЫЕ ЛИГИ, СБОРНЫЕ, ИМЕНА, ПРОИЗВОДИТЕЛЬНОСТЬ ================= */
+// страны новых лиг
+Object.assign(C2N,{IRL:'Ирландия',NIR:'Северная Ирландия',FIN:'Финляндия',ISL:'Исландия',GEO:'Грузия',ARM:'Армения',BLR:'Беларусь',LAT:'Латвия',LTU:'Литва',EST:'Эстония',BIH:'Босния и Герцеговина',ALB:'Албания',MDA:'Молдова',MNE:'Черногория',CHN:'Китай',EGY:'Египет',MAR:'Марокко',RSA:'ЮАР',CHI:'Чили',COL:'Колумбия',URU:'Уругвай',ECU:'Эквадор',PER:'Перу',CAN:'Канада',IRN:'Иран',IND:'Индия'});
+for(const k of ['NIR','FIN','ISL','ARM','BLR','LAT','LTU','EST','MDA','MNE','CHN','RSA','PER','IND'])FX[k]=C2N[k];
+Object.assign(CUPN,{ENG:'Кубок Англии',IRL:'Кубок Ирландии',NIR:'Ирландский кубок',FIN:'Кубок Финляндии',ISL:'Кубок Исландии',GEO:'Кубок Грузии',ARM:'Кубок Армении',BLR:'Кубок Беларуси',LAT:'Кубок Латвии',LTU:'Кубок Литвы',EST:'Кубок Эстонии',BIH:'Кубок Боснии и Герцеговины',ALB:'Кубок Албании',MDA:'Кубок Молдовы',MNE:'Кубок Черногории',CHN:'Кубок Китая',EGY:'Кубок Египта',MAR:'Кубок трона',RSA:'Кубок Недбанк',CHI:'Кубок Чили',COL:'Кубок Колумбии',URU:'Кубок АУФ',ECU:'Кубок Эквадора',PER:'Кубок Бисентенарио',CAN:'Канадский чемпионат',IRN:'Кубок Хазфи',IND:'Суперкубок Индии'});
+// реальные переходы между дивизионами 2025 (для старта в 2025)
+REAL25.push(['ENG3',['Бирмингем Сити','Чарльтон','Рексем','Шрусбери Таун','Кембридж Юнайтед','Бристоль Роверс','Кроули Таун'],['Кардифф Сити','Лутон Таун','Плимут Аргайл','Донкастер Роверс','Порт Вейл','Брэдфорд Сити','АФК Уимблдон']],
+ ['ENG4',['Донкастер Роверс','Порт Вейл','Брэдфорд Сити','АФК Уимблдон','Карлайл Юнайтед','Моркам'],['Шрусбери Таун','Кембридж Юнайтед','Бристоль Роверс','Кроули Таун','Барнет','Олдем Атлетик']]);
+// отступные по лигам
+Object.assign(RCL,{CHN:{t:'common',p:.4,why:'встречаются в контрактах иностранцев'},COL:{t:'common',p:.55,mul:[0,3.5,2.6,1.8,1.3],why:'распространены, как во всей Южной Америке'},URU:{t:'common',p:.55,mul:[0,3.5,2.6,1.8,1.3],why:'распространены, обычно в долларах'},ECU:{t:'common',p:.5,why:'встречаются часто'},CHI:{t:'common',p:.45,why:'встречаются часто'},PER:{t:'common',p:.4,why:'встречаются'},EGY:{t:'rare',p:.15,why:'редкость: клубы держат игроков жёстко'},MAR:{t:'rare',p:.15,why:'редкость'},RSA:{t:'rare',p:.2,why:'встречаются редко'},IRN:{t:'rare',p:.15,why:'редкость'},IND:{t:'common',p:.35,why:'встречаются в контрактах ISL'}});
+
+// ===== имена для новых национальностей =====
+const NP={
+'Северная Ирландия':[['Конор','Шейн','Джонни','Стюарт','Пэдди','Джош','Шей','Айзек'],['Брэдли','Фергюсон','Эванс','Чарльз','Макканн','Магеннис','Прайс','Дэвис']],
+'Финляндия':[['Теему','Лукас','Глен','Роберт','Яакко','Оливер','Тимо','Фредрик'],['Пукки','Храдецки','Каманн','Ивайло','Ойянпера','Антман','Тайминен','Ялонен']],
+'Исландия':[['Гильфи','Альберт','Арон','Йоун','Хакон','Сверрир','Ороур','Исак'],['Сигурдссон','Гудмундссон','Гуннарссон','Торстейнссон','Харальдссон','Ингасон','Йоханнессон','Бергманн']],
+'Армения':[['Генрих','Тигран','Варазтад','Эдгар','Камо','Норберто','Ованнес','Грант'],['Мхитарян','Барсегян','Арутюнян','Бабаян','Оганесян','Тигранян','Акопян','Саркисян']],
+'Беларусь':[['Александр','Максим','Денис','Илья','Павел','Никита','Дмитрий','Владислав'],['Глеб','Ебенцев','Полячек','Шевченко','Ковалёв','Корзун','Лисаковский','Клименко']],
+'Латвия':[['Кристерс','Янис','Роланд','Дмитрийс','Владислав','Эдгар','Мартиньш','Раймонд'],['Тобертс','Иконниковс','Юревичс','Савалниекс','Гутковскис','Озолс','Зелменис','Кригерс']],
+'Литва':[['Федор','Гвидас','Арвидас','Эдвинас','Пиюс','Модестас','Юстас','Довидас'],['Черных','Гинейтис','Новиковас','Гиргждис','Ширвис','Воробьёвас','Лекявичюс','Казлаускас']],
+'Эстония':[['Карол','Рауно','Хенрик','Мартин','Каспер','Маттиас','Виллем','Ханс'],['Меттс','Саппинен','Ояматс','Мийл','Ваба','Кяйт','Пейпс','Танк']],
+'Молдова':[['Ион','Виталие','Артур','Вадим','Никита','Серджиу','Олег','Даниэль'],['Николаеску','Дамашкан','Ионицэ','Ротару','Попеску','Штефан','Платика','Райлян']],
+'Черногория':[['Стефан','Никола','Марко','Милош','Андрия','Стеван','Драгиша','Вук'],['Савич','Йоветич','Вешович','Раденович','Крстович','Шиякович','Вукович','Мугоша']],
+'Китай':[['Ву','Чжан','Ван','Ли','Тань','Вэй','Линь','Цзян'],['Лэй','Юйнин','Шилэй','Ланфэн','Лун','Шихао','Лянмин','Шэнлун']],
+'ЮАР':[['Перси','Теботхо','Ронвен','Мтокоси','Сифо','Лайл','Эвиденс','Ойсейн'],['Тау','Мокоена','Уильямс','Нкота','Мбуле','Фостер','Макгопа','Ахмед']],
+'Перу':[['Паоло','Андре','Ренато','Педро','Хоэль','Луис','Бриан','Йоширо'],['Герреро','Карильо','Тапия','Гальесе','Санчес','Адвинкула','Рейна','Флорес']],
+'Индия':[['Сунил','Сахал','Анирудх','Лаллиянзуала','Санделш','Гурприт','Сурэш','Ракеш'],['Четри','Абдул Самад','Тхапа','Чхангте','Джинган','Сингх Сандху','Уангджам','Беке']],
+'Северная Македония':[['Элиф','Эзгьян','Энис','Стефан','Боян','Дарко','Марьян','Бобан'],['Элмас','Алиоски','Бардхи','Ристовски','Милевски','Велкоски','Радески','Николов']],
+'Косово':[['Ведат','Эдон','Милот','Арбёр','Ламбрехт','Флорент','Фиситим','Амир'],['Мурики','Жегрова','Рашица','Зеневи','Хадергьонай','Мухаремай','Бериша','Рахмани']],
+'Венесуэла':[['Саломон','Йефферсон','Хосе','Дарвин','Томас','Хон','Яньел','Эдуард'],['Рондон','Сотельдо','Мартинес','Мачис','Ринкон','Чансельор','Эррера','Бельо']],
+'Боливия':[['Марсело','Мигель','Рамиро','Хенри','Луис','Роберто','Карлос','Гильермо'],['Морено','Терсерос','Вака','Вака Диес','Аргандонья','Фернандес','Ламперт','Вискарра']],
+'Коста-Рика':[['Кейлор','Джоэль','Брайан','Селсо','Франсиско','Хосимар','Мануэль','Аллан'],['Навас','Кэмпбелл','Руис','Борхес','Кальво','Алькосер','Угальде','Круз']],
+'Ямайка':[['Леон','Майкл','Шамар','Деморай','Итан','Кейси','Бобби','Андре'],['Бейли','Антонио','Николсон','Грей','Пинок','Палмер','Рид','Блейк']],
+'Панама':[['Анибаль','Адальберто','Хосе','Фидель','Эрик','Исмаэль','Эдгар','Сесил'],['Годой','Карраскилья','Фахардо','Эскобар','Дэвис','Диас','Барсенас','Уотерман']],
+'Тунис':[['Вахби','Юссеф','Эллиас','Айса','Ханнибал','Мохамед','Монтасар','Али'],['Хазри','Мсакни','Схири','Лайдуни','Межбри','Дрегер','Тальби','Маалуль']],
+'Буркина-Фасо':[['Бертран','Эдмон','Иссуф','Гюстав','Хассан','Стив','Блати','Дангуа'],['Траоре','Тапсоба','Дайо','Сангаре','Бандэ','Яго','Туре','Камара']],
+'ДР Конго':[['Седрик','Йоан','Шансель','Артюр','Гаэль','Самюэль','Фисто','Мешак'],['Бакамбу','Висса','Мбемба','Масуаку','Какута','Мутамба','Мейиз','Элия']],
+'Кабо-Верде':[['Райан','Жамиру','Гарри','Бебе','Кевин','Логан','Стопира','Диней'],['Мендеш','Монтейру','Тавареш','Перейра','Пина','Кошта','Ваш','Лопеш']],
+'Гвинея':[['Серу','Наби','Морла','Илайш','Мохамед','Амаду','Франсуа','Ибрагима'],['Гирасси','Кейта','Камара','Сильла','Бангура','Диаките','Конате','Суаре']],
+'Замбия':[['Патсон','Эноч','Фэшион','Кингс','Ларри','Лаббо','Клатус','Стоппила'],['Дака','Мвепу','Сакала','Камбоул','Бвалья','Чама','Сунзу','Мусонда']],
+'Ангола':[['Желсон','Мабулулу','Жиреш','Фредди','Зито','Мило','Нуну','Бастош'],['Дала','Агоштинью','Кенгуэ','Рибейру','Лусиану','Ширинда','Мануэл','Нето']],
+'Гамбия':[['Муса','Абло','Ямуса','Эбу','Омар','Ебриман','Алью','Асан'],['Бэрроу','Марена','Сохна','Колли','Сагнья','Дармэ','Сейди','Джоб']],
+'Габон':[['Пьер-Эмерик','Марио','Дени','Гуэлор','Аарон','Андре','Бруно','Ллойд'],['Обамеянг','Лемина','Буанга','Канга','Салли','Эколле','Эко','Палун']],
+'Ирак':[['Айман','Мохаммед','Амджед','Али','Хуссейн','Ибрагим','Заид','Юсеф'],['Хуссейн','Аль-Амари','Аттван','Аднан','Байеш','Тахсин','Аль-Ани','Амин']],
+'Иордания':[['Муса','Язан','Махмуд','Ихсан','Нур','Али','Ахмад','Ибрагим'],['Аль-Тамари','Аль-Наимат','Аль-Мардаси','Хаддад','Аль-Ахмад','Олван','Абу Лайла','Сааде']],
+'Оман':[['Мухсин','Харриб','Ахмед','Абдулла','Салах','Халид','Джамиль','Исам'],['Аль-Гассани','Аль-Саади','Аль-Касби','Фавааз','Аль-Ямахи','Аль-Хаджри','Аль-Яхмади','Аль-Субхи']],
+'Бахрейн':[['Мохамед','Али','Камиль','Абдулла','Махди','Сайед','Ахмед','Хамад'],['Мадан','Мархун','Аль-Аасвад','Юсуф','Хумайдан','Аль-Хардан','Харун','Аль-Шамсан']],
+'Сирия':[['Омар','Мохаммад','Махмуд','Аммар','Абдулрахман','Пабло','Ибрагим','Халид'],['Альсома','Хрбин','Аль-Мавас','Рамадан','Вейс','Сабаг','Альмбайед','Кутаифан']],
+'Палестина':[['Одай','Тамер','Мусаб','Ахмед','Мохаммед','Ислам','Ясер','Абдалла'],['Дабах','Сеям','Аль-Баттат','Кумбор','Яссин','Батран','Хамдан','Джабер']],
+'Киргизия':[['Валерий','Бекжан','Кай','Гулжигит','Тамирлан','Эрназ','Мирлан','Адилет'],['Кичин','Сагынбаев','Мерк','Алыкулов','Козубаев','Абдыкадыров','Мурзаев','Кенжебаев']],
+'Таджикистан':[['Парвизджон','Шахром','Алишер','Рустам','Эхсон','Вахдат','Амадони','Манучехр'],['Умарбаев','Самиев','Джалилов','Сафаров','Пандшанбе','Ханонов','Камолов','Сафаров']],
+'Таиланд':[['Чанатип','Супачок','Теерасил','Эккания','Тиратон','Сарач','Пансса','Вораван'],['Сонгкрасин','Сарачат','Данго','Пхоруасаранон','Бунматан','Юэн','Хеммапхан','Чаймуанг']],
+'Вьетнам':[['Нгуен','Чан','Ле','Фам','Хоанг','Бюи','До','Ву'],['Куанг Хай','Ван Хау','Тиен Линь','Конг Фыонг','Динь Чонг','Ван Тоан','Туан Ань','Тхань Бинь']],
+'Малайзия':[['Сафави','Ариф','Фейсал','Акрам','Ла’Вейн','Доминик','Азам','Сиамер'],['Расид','Айман','Халим','Махинан','Росс','Тан','Азми','Кутбуддин']],
+'Индонезия':[['Мартен','Эгги','Пратама','Витан','Ракхмат','Джей','Тхом','Аснави'],['Паэс','Маулана','Архан','Сулейман','Ирианто','Идзес','Хайе','Мангкуалам']],
+'Ливан':[['Хасан','Мохамад','Надер','Касем','Мустафа','Бассель','Сун','Махер'],['Маатук','Хайдар','Матар','Аль-Зейн','Матар','Джрадех','Хамдан','Сабра']],
+'Новая Зеландия':[['Крис','Либерато','Мэттью','Тим','Бен','Сарпреет','Майкл','Элайджа'],['Вуд','Какаче','Гаррард','Пейн','Уэйн','Сингх','Бокси','Джаст']],
+'Люксембург':[['Леандро','Жерсон','Даниэль','Ларс','Максим','Себастьен','Кристофер','Ванни'],['Баррейру','Родригеш','Синани','Гербер','Шон','Тилль','Мартинс','Даниэль']],
+'Мальта':[['Тедди','Джодерик','Пол','Мэттью','Стив','Кайл','Бэйзил','Ян'],['Теума','Ганни','Мбонг','Гуйллаумье','Борг','Каллеха','Шемби','Мускат']],
+'Туркменистан':[['Арслан','Ахмет','Руслан','Мекан','Вахит','Гурбангелди','Эльман','Дидар'],['Аманов','Атаев','Мингазов','Сапаров','Оразсахедов','Аннадурдыев','Тагаев','Дурдыев']],
+'Кувейт':[['Юсеф','Бадер','Фахад','Мубарак','Абдулла','Шабаиб','Хамад','Эйд'],['Насер','Аль-Мутава','Аль-Хаджери','Аль-Фанини','Аль-Буреики','Аль-Халди','Харби','Аль-Решиди']],
+'Гондурас':[['Альберт','Энтони','Ромель','Энди','Луис','Дени','Дэвид','Кевин'],['Элис','Лосано','Киото','Найхайм','Палма','Мальдонадо','Руис','Лопес']],
+'Сальвадор':[['Хайро','Альекс','Бриан','Нельсон','Марио','Эрик','Мауро','Дарвин'],['Энрикес','Ролдан','Хиль','Бонилья','Хименес','Шевес','Салазар','Серен']],
+'Гватемала':[['Рубио','Оскар','Даррвин','Арквимидес','Хосе','Хона','Карлос','Алекс'],['Рубин','Сантис','Лом','Ордоньес','Моралес','Сантос','Чинчилья','Гарсия']],
+'Кения':[['Майкл','Виктор','Эрик','Масуд','Джозеф','Даниэль','Ричард','Эрик'],['Олунга','Ваньяма','Омондо','Джума','Окуму','Санде','Одхиамбо','Ованга']],
+'Уганда':[['Халид','Эммануэль','Аллан','Фарук','Денис','Стивен','Тимоти','Мудду'],['Аучо','Окват','Окелло','Миа','Онйанго','Сали','Авани','Мукаса']],
+'Бенин':[['Стив','Седрик','Джоди','Ассан','Сессиньон','Татьяна','Маттео','Расак'],['Мунье','Хунтонжи','Лима','Дангбето','Адеоти','Дуамбо','Ахуди','Нонпо']],
+'Того':[['Кевин','Фарес','Джоэль','Ашраф','Эмманюэль','Ногвани','Ричард','Джейкоб'],['Денкей','Бахи','Кото','Эхавигбе','Адебайор','Кангни','Эбоа','Тадьо']],
+'Мозамбик':[['Режинальду','Гени','Каташи','Эдмилсон','Клесиу','Витинья','Бруну','Дину'],['Фарьа','Катамо','Вагуэ','Мунгуэ','Бане','Альмейда','Ланга','Кошта']],
+'Танзания':[['Мбвана','Симон','Фейсал','Ибрагим','Новатус','Эрасто','Химид','Аззиз'],['Саматта','Мсува','Салум','Ами','Мируши','Ньони','Мкуде','Ки']],
+'Зимбабве':[['Марвелус','Кнаупто','Хадсон','Тино','Тендайи','Джордан','Ишмаэль','Мунаши'],['Накамба','Катсанде','Чимбвандо','Кадева','Дарикваа','Земи','Вадзанаи','Чиропа']],
+'Сьерра-Леоне':[['Мохамед','Кей','Мусту','Альхаджи','Стивен','Джулиан','Амаду','Камара'],['Камара','Каллон','Барри','Седжей','Саффа','Бангура','Конте','Секу']],
+'Экваториальная Гвинея':[['Эмилио','Педро','Хосе','Иван','Федерико','Пабло','Карлос','Хесус'],['Нсуэ','Обианг','Мачин','Салвадор','Бикоро','Ганет','Оуоно','Эньгуэ']],
+'Ливия':[['Ахмед','Мохаммед','Хамди','Анис','Сунд','Абдулла','Нури','Муафак'],['Бен Али','Аль-Тарбулси','Зинтани','Саад','Аль-Масли','Хадиа','Бузиан','Сухейб']],
+'Эфиопия':[['Салаадин','Гетанех','Шимелис','Амануэль','Абубакер','Адане','Фекаду','Цегайе'],['Саид','Кебеде','Бекеле','Гебремикаэль','Назир','Гирма','Тесфайе','Мулугета']],
+'Судан':[['Мохамед','Абделрахман','Валиэлдин','Яссир','Мустафа','Ахмед','Мусааб','Сейф'],['Абдалла','Кук','Махмуд','Мозамиль','Карши','Тешер','Мохаммед','Тайиб']],
+'Кюрасао':[['Леандро','Куки','Тахит','Элсон','Жюриен','Джарчинио','Брандли','Ройстон'],['Бакуна','Мартина','Чонг','Хоой','Гаари','Антония','Куваас','Дрентер']],
+'Суринам':[['Шейрал','Тьяронн','Джастин','Кельвин','Глен','Райан','Найджел','Гьяно'],['Флоранус','Хери','Лонвейк','Гомер','Рейгер','Донк','Хасселбанк','Кейзер']],
+'Тринидад и Тобаго':[['Кевин','Левидж','Райан','Шакил','Алвин','Джабари','Даниэль','Марвин'],['Молино','Гарсия','Телфер','Бэрроу','Джонс','Кемпбелл','Феникс','Филлипс']],
+'Фарерские острова':[['Гуннар','Йоан','Брандур','Клаеминт','Солви','Хальгрим','Рогви','Сонни'],['Нильсен','Эдмундссон','Хендриксон','Ольсен','Вальнхольм','Давидсен','Балдвинссон','Хансен']],
+'Гонконг':[['Чан','Вонг','Ли','Тан','Лам','Чунь','Хо','Юэн'],['Шиу Кит','Вай Хо','Ка Чун','Хин Ки','Сиу Хон','Чи Мин','Йиу Лап','Ман Вай']],
+'Мавритания':[['Абубакар','Аль-Хасан','Нассим','Ибрагима','Алассан','Хемейя','Ауф','Сидахмед'],['Камара','Буданн','Тандиа','Колл','Диоп','Траоре','Ба','Ваг']],
+'Люксембург ':[[],[]]};
+delete NP['Люксембург '];
+// регион. «семьи» имён для остальных сборных
+const FAM={wafr:[['Мамаду','Ибраима','Ла','Амаду','Усман','Абдулай','Сейду','Секу'],['Диалло','Траоре','Кулибали','Сиссе','Камара','Диаките','Саного','Кейта']],
+ eafr:[['Джозеф','Эммануэль','Даниэль','Абдул','Хамиси','Саймон','Чарльз','Патрик'],['Мусоке','Мванги','Нданда','Хамиси','Кибуйя','Ньонго','Джума','Бвире']],
+ arab:[['Мохаммед','Ахмед','Али','Халид','Омар','Юсеф','Салем','Хамад'],['Аль-Хашими','Аль-Амри','Салем','Аль-Ани','Аль-Сайед','Хассан','Аль-Масри','Мансур']],
+ sea:[['Нгуен','Чан','Ли','Мохд','Ахмад','Рахман','Сай','Чжэн'],['Туан','Мин','Хуэй','Фикри','Ризал','Хуссейн','Лонг','Вэй']],
+ carib:[['Ромарио','Шакил','Кеандре','Даниэль','Кевин','Деванте','Джалин','Кашон'],['Джонсон','Браун','Уильямс','Кэмпбелл','Томпсон','Смит','Ричардс','Грант']],
+ lat:[['Хуан','Луис','Карлос','Хосе','Мигель','Диего','Андрес','Кристиан'],['Гонсалес','Родригес','Мартинес','Лопес','Перес','Гомес','Флорес','Рамос']],
+ euro:[['Даниэль','Марко','Лука','Никола','Алекс','Матео','Адриан','Давид'],['Мюллер','Росси','Ковач','Попов','Ферреро','Шмидт','Баллеста','Мартини']],
+ ocea:[['Тейва','Ману','Роко','Самуэла','Джозайя','Ранди','Эмметт','Тевита'],['Тупоу','Наваи','Кумар','Ватоа','Тевита','Капуро','Сина','Тамату']]};
+const FAMOF={'Андорра':'euro','Гибралтар':'euro','Сан-Марино':'euro','Лихтенштейн':'euro','Гаити':'carib','Конго':'wafr','Гвинея-Бисау':'wafr','Малави':'eafr','Намибия':'eafr','Ботсвана':'eafr','Коморы':'wafr','Нигер':'wafr','Новая Каледония':'ocea'};
+Object.assign(XN,NP);for(const n in FAMOF)if(!XN[n])XN[n]=FAM[FAMOF[n]];
+
+// новые сборные (оставшиеся члены ФИФА)
+Object.assign(NT,{'Йемен':[50,51,'AFC','h|#ce1126,#fff,#000'],'Филиппины':[53,55,'AFC','h|#0038a8,#ce1126'],'Сингапур':[49,49,'AFC','h|#ef3340,#fff'],'Мьянма':[47,47,'AFC','h|#fecb00,#34b233,#ea2839'],'КНДР':[54,54,'AFC','h|#024fa2,#ed1c27,#024fa2'],'Афганистан':[45,46,'AFC','v|#000,#d32011,#007a36'],'Бангладеш':[43,44,'AFC','h|#006a4e'],'Непал':[42,42,'AFC','h|#dc143c,#003893'],'Мальдивы':[40,40,'AFC','h|#d21034,#007e3a,#d21034'],'Камбоджа':[42,43,'AFC','h|#032ea1,#e00025,#032ea1'],'Лаос':[40,40,'AFC','h|#ce1126,#002868,#ce1126'],'Монголия':[40,41,'AFC','v|#da2032,#015197,#da2032'],'Шри-Ланка':[36,36,'AFC','h|#ffbe29,#8d153a'],
+ 'Никарагуа':[55,56,'CONCACAF','h|#0067c6,#fff,#0067c6'],'Доминиканская Республика':[52,53,'CONCACAF','h|#002d62,#ce1126'],'Куба':[48,48,'CONCACAF','h|#002a8f,#fff,#002a8f,#fff,#002a8f'],'Пуэрто-Рико':[46,47,'CONCACAF','h|#ed0000,#fff,#ed0000'],'Гренада':[45,45,'CONCACAF','h|#ce1126,#fcd116,#007a5e'],'Бермуды':[45,45,'CONCACAF','h|#cf142b'],'Сент-Китс и Невис':[44,44,'CONCACAF','h|#009e49,#000,#ce1126'],
+ 'Руанда':[55,56,'CAF','h|#00a1de,#00a1de,#fad201,#20603d'],'Либерия':[54,54,'CAF','h|#bf0a30,#fff,#bf0a30,#fff,#bf0a30'],'Мадагаскар':[56,56,'CAF','h|#fc3d32,#007e3a'],'Бурунди':[52,52,'CAF','h|#ce1126,#fff,#1eb53a'],'Чад':[45,45,'CAF','v|#002664,#fecb00,#c60c30'],'Лесото':[46,46,'CAF','h|#00209f,#fff,#009543'],'Эсватини':[45,45,'CAF','h|#3e5eb9,#b10c0c,#3e5eb9'],'ЦАР':[50,50,'CAF','h|#003082,#fff,#289728,#ffce00'],'Южный Судан':[43,43,'CAF','h|#000,#da121a,#078930'],'Маврикий':[42,42,'CAF','h|#ea2839,#1a206d,#ffd500,#00a551'],'Сан-Томе и Принсипи':[40,40,'CAF','h|#12ad2b,#ffce00,#12ad2b'],'Сейшелы':[39,39,'CAF','h|#003f87,#fcd856,#d62828,#fff,#007a3d'],'Джибути':[38,38,'CAF','h|#6ab2e7,#12ad2b'],'Сомали':[36,36,'CAF','h|#4189dd'],'Эритрея':[38,38,'CAF','h|#12ad2b,#ea0437,#4189dd'],
+ 'Таити':[47,47,'OFC','h|#ce1126,#fff,#ce1126'],'Фиджи':[47,48,'OFC','h|#68bfe5'],'Соломоновы Острова':[48,49,'OFC','h|#0051ba,#fcd116,#215b33'],'Вануату':[44,44,'OFC','h|#d21034,#000,#009543'],'Папуа — Новая Гвинея':[43,43,'OFC','h|#ce1126,#000']});
+for(const n of ['Йемен','Ирак','Оман','Бахрейн','Кувейт','Сирия','Палестина','Иордания','Ливан','Ливия','Судан'])if(!XN[n])XN[n]=FAM.arab;
+for(const n of ['Филиппины','Сингапур','Мьянма','Камбоджа','Лаос','Бангладеш','Непал','Мальдивы','Шри-Ланка','Монголия','КНДР','Афганистан'])if(!XN[n])XN[n]=FAM.sea;
+for(const n of ['Доминиканская Республика','Куба','Пуэрто-Рико','Никарагуа'])if(!XN[n])XN[n]=FAM.lat;
+for(const n of ['Гренада','Бермуды','Сент-Китс и Невис'])if(!XN[n])XN[n]=FAM.carib;
+for(const n of ['Руанда','Бурунди','Мадагаскар','Лесото','Эсватини','Южный Судан','Маврикий','Сейшелы','Джибути','Сомали','Эритрея'])if(!XN[n])XN[n]=FAM.eafr;
+for(const n of ['Либерия','Чад','ЦАР','Сан-Томе и Принсипи'])if(!XN[n])XN[n]=FAM.wafr;
+for(const n of ['Таити','Фиджи','Соломоновы Острова','Вануату','Папуа — Новая Гвинея'])if(!XN[n])XN[n]=FAM.ocea;
+// флаги и коды
+for(const n in NT){if(!NATF[n]){const code='N'+(Object.keys(NATF).length+100);NATF[n]=code;FX[code]=n}}
+// игроки этих стран появляются на рынке (с небольшим весом)
+const NEWN=['Северная Ирландия','Финляндия','Исландия','Армения','Беларусь','Латвия','Литва','Эстония','Молдова','Черногория','Китай','ЮАР','Перу','Индия','Северная Македония','Косово','Венесуэла','Боливия','Коста-Рика','Ямайка','Панама','Тунис','Буркина-Фасо','ДР Конго','Кабо-Верде','Гвинея','Замбия','Ангола','Гамбия','Габон','Ирак','Иордания','Оман','Бахрейн','Сирия','Киргизия','Таджикистан','Таиланд','Вьетнам','Малайзия','Индонезия','Новая Зеландия','Люксембург','Мальта','Гондурас','Кения','Уганда','Бенин','Того','Мозамбик','Зимбабве','Сьерра-Леоне','Кюрасао','Суринам','Тринидад и Тобаго','Ливия'];
+NEWN.forEach(n=>{if(!NATS.some(x=>x[0]===n)&&XN[n]&&XN[n][0].length)NATS.push([n,XN[n][0],XN[n][1]])});
+Object.assign(NATW,{'Северная Ирландия':.35,'Финляндия':.4,'Исландия':.25,'Армения':.3,'Беларусь':.4,'Латвия':.2,'Литва':.2,'Эстония':.15,'Молдова':.2,'Черногория':.3,'Китай':.4,'ЮАР':.4,'Перу':.45,'Индия':.25,'Северная Македония':.3,'Косово':.35,'Венесуэла':.45,'Боливия':.25,'Коста-Рика':.3,'Ямайка':.35,'Панама':.25,'Тунис':.45,'Буркина-Фасо':.4,'ДР Конго':.55,'Кабо-Верде':.3,'Гвинея':.45,'Замбия':.3,'Ангола':.3,'Гамбия':.3,'Габон':.25,'Ирак':.25,'Иордания':.2,'Оман':.15,'Бахрейн':.12,'Сирия':.15,'Киргизия':.2,'Таджикистан':.2,'Таиланд':.25,'Вьетнам':.2,'Малайзия':.15,'Индонезия':.25,'Новая Зеландия':.25,'Люксембург':.15,'Мальта':.1,'Гондурас':.2,'Кения':.2,'Уганда':.2,'Бенин':.25,'Того':.2,'Мозамбик':.15,'Зимбабве':.2,'Сьерра-Леоне':.2,'Кюрасао':.2,'Суринам':.2,'Тринидад и Тобаго':.12,'Ливия':.1});
+// внешность
+DARKN.push('ЮАР','ДР Конго','Буркина-Фасо','Кабо-Верде','Гвинея','Замбия','Ангола','Гамбия','Габон','Ямайка','Кения','Уганда','Бенин','Того','Мозамбик','Танзания','Зимбабве','Сьерра-Леоне','Экваториальная Гвинея','Кюрасао','Суринам','Тринидад и Тобаго','Гаити','Мавритания','Эфиопия','Судан','Конго','Гвинея-Бисау','Нигер','Малави','Намибия','Ботсвана','Коморы','Руанда','Бурунди','Либерия','Чад','ЦАР','Мадагаскар','Южный Судан','Сьерра-Леоне');
+MIDN.push('Армения','Перу','Индия','Тунис','Ирак','Иордания','Оман','Бахрейн','Сирия','Палестина','Ливан','Ливия','Кувейт','Венесуэла','Боливия','Коста-Рика','Панама','Гондурас','Сальвадор','Гватемала','Йемен','Косово','Северная Македония','Таджикистан','Туркменистан','Бангладеш','Непал','Шри-Ланка','Афганистан','Никарагуа','Доминиканская Республика','Куба','Пуэрто-Рико');
+ASN.push('Китай','Таиланд','Вьетнам','Малайзия','Индонезия','Киргизия','Гонконг','Филиппины','Сингапур','Мьянма','КНДР','Камбоджа','Лаос','Монголия');
+
+// ===== база игроков: рынок больше =====
+{const _fm2=fillMarket;fillMarket=function(){_fm2();const extra=10+Math.min(10,Math.floor(S.rep/10));let k=0;while(k<extra&&S.market.length<60){S.market.push(genPlayer());k++}}}
+
+// ===== производительность: отложенное сохранение, компактные данные =====
+{const _sv=save;let svT=0;const flush=()=>{if(svT){clearTimeout(svT);svT=0;try{compactState()}catch(e){}_sv()}};
+ save=function(){if(svT)clearTimeout(svT);svT=setTimeout(()=>{svT=0;try{compactState()}catch(e){}_sv()},400)};
+ window.addEventListener('pagehide',flush);document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()});window.addEventListener('beforeunload',flush);window._flushSave=flush}
+function compactState(){if(!S)return;if(S.cf)for(const n in S.cf){const f=S.cf[n];for(const k in f)if(typeof f[k]==='number'&&!Number.isInteger(f[k]))f[k]=Math.round(f[k])}
+ if(S.pm)for(const d in S.pm){const T=S.pm[d];for(const k in T){const v=T[k];if(v.length>4&&k.includes('#')&&!v[7])T[k]=v.slice(0,4)}}}
+// игрок месяца: имя берём из состава, если не сохранено
+{const _pa=pomAward;pomAward=function(w){if(S&&S.pm)for(const d in S.pm){const T=S.pm[d];for(const k in T){const v=T[k];if(v.length<=4&&k.includes('#')){const[cn,i]=k.split('#');const x=(S.np&&S.np[cn]||[])[+i];if(x)T[k]=v.concat([x[0],cn,x[1],0]);else T[k]=v.concat(['Игрок «'+cn+'»',cn,'',0])}}}return _pa(w)}}
+// реалистичнее: большие футбольные страны чаще встречаются на рынке
+Object.assign(NATW,{'Бразилия':5,'Франция':4.5,'Испания':4,'Аргентина':3.6,'Англия':4,'Германия':3.5,'Португалия':3,'Италия':3,'Нидерланды':2.5,'Бельгия':1.8,'Хорватия':1.4,'Сербия':1.4,'Нигерия':1.5,'Сенегал':1.4,'Колумбия':1.4,'Уругвай':1.3,'Марокко':1.3,'Турция':1.3,'Дания':1.1,'Швейцария':1,'Норвегия':1,'Швеция':1,'Польша':1.1,'Украина':1,'Австрия':1,'Чехия':.9,'Греция':.8,'Шотландия':.8,'Япония':1,'Узбекистан':.8});
+
+/* ================= v38: УДОБСТВО НА ТЕЛЕФОНЕ, ПОИСК КЛУБОВ, ГРУППЫ СТРАН ================= */
+const CONF_OF=c=>{const C=CTY[c];if(!C)return'Другие';if(!C.afc)return'Европа (УЕФА)';return C.conf==='КОНМЕБОЛ'?'Южная Америка':C.conf==='КОНКАКАФ'?'Северная Америка':C.conf==='КАФ'?'Африка':'Азия и Океания'};
+const CONF_ORD=['Европа (УЕФА)','Южная Америка','Северная Америка','Азия и Океания','Африка'];
+function ctyOptions(sel,withAll){const g={};Object.keys(CTY).forEach(k=>{(g[CONF_OF(k)]=g[CONF_OF(k)]||[]).push(k)});
+ return(withAll?`<option value="ALL" ${sel==='ALL'?'selected':''}>Все страны</option>`:'')+CONF_ORD.filter(x=>g[x]).map(x=>`<optgroup label="${x}">${g[x].sort((a,b)=>CTY[a].n.localeCompare(CTY[b].n,'ru')).map(k=>`<option value="${k}" ${sel===k?'selected':''}>${CTY[k].n}${CTY[k].d.length>1?` (${CTY[k].d.length} див.)`:''}</option>`).join('')}</optgroup>`).join('')}
+// таблицы лиг: список стран по конфедерациям
+{const _vt=vTables;vTables=function(){const h=_vt().split('<div class="scroll"><table class="lt">').join('<div class="scroll lgt"><table class="lt">');return h.replace(/(<select id="tcsel"[^>]*>)[\s\S]*?(<\/select>)/,(m,a,b)=>a+ctyOptions(S.tc,false)+b)}}
+// все клубы: поиск, фильтр дивизиона, постраничный вывод, компактный вид на телефоне
+const isMob=()=>matchMedia('(max-width:700px)').matches;
+function listRows(cs,lim){const m=isMob();const L=cs.slice(0,lim);
+ if(m)return L.map(c=>`<div class="lrow click" data-club="${esc(c.n)}">${badge(c,30)}<div class="lmain"><b>${esc(c.n)}</b><div class="mut">${flag(c.cty,14)} ${esc(CTY[c.cty].d[tier(c)-1]||'')} · ${posOf(c.n).split(' ')[0]} м. · ${esc(c.st)}</div></div><div class="lside"><span class="stars">${stars(crep(c))}</span><small>${eur(cfOf(c).tb)}</small></div></div>`).join('');
+ return`<div class="scroll"><table class="lt"><thead><tr><th>Клуб</th><th>Лига</th><th>Репутация</th><th>Стадион</th><th class="n">Мест</th><th class="n">Бюджет</th><th class="n">Место</th></tr></thead><tbody>${L.map(c=>`<tr class="click" data-club="${esc(c.n)}"><td class="club"><div class="cl">${badge(c,22)}${esc(c.n)}</div></td><td>${flag(c.cty,18)} ${esc(CTY[c.cty].d[tier(c)-1])}</td><td><span class="stars">${stars(crep(c))}</span> ${Math.round(crep(c))}</td><td style="white-space:normal">${esc(c.st)}</td><td class="n">${c.cap.toLocaleString('ru-RU')}</td><td class="n" style="white-space:nowrap">${eur(cfOf(c).tb)}</td><td class="n">${posOf(c.n).split(' ')[0]}</td></tr>`).join('')}</tbody></table></div>`}
+function listFiltered(){const q=(S.lcq||'').trim().toLowerCase();const tf=S.lct||0;
+ return ACL().filter(c=>(S.lc==='ALL'||!S.lc||c.cty===S.lc)&&(!tf||tier(c)===tf)&&(!q||c.n.toLowerCase().includes(q)||(c.st||'').toLowerCase().includes(q))).sort((a,b)=>crep(b)-crep(a))}
+vList=function(){if(!S.lc)S.lc='ALL';const cs=listFiltered(),lim=S.lcN||40;const maxT=S.lc==='ALL'?4:CTY[S.lc].d.length;
+ return`<div class="lfilt"><input id="lcq" type="search" placeholder="🔍 Название клуба или стадиона" value="${esc(S.lcq||'')}" autocomplete="off"><select id="lcsel" aria-label="Страна">${ctyOptions(S.lc,true)}</select>
+ <div class="row" style="gap:6px;flex-wrap:wrap"><button class="chip ${!S.lct?'on':''}" data-lct="0">Все дивизионы</button>${Array.from({length:maxT},(_,i)=>`<button class="chip ${S.lct===i+1?'on':''}" data-lct="${i+1}">${S.lc!=='ALL'?esc(CTY[S.lc].d[i]):(i+1)+'-й дивизион'}</button>`).join('')}</div></div>
+ <div class="mut" style="font-size:13px;margin:6px 0"><b id="lcn">${cs.length}</b> клубов · эмблемы — упрощённые значки в цветах клубов. Составы лиг — по реальному сезону старта, дальше меняются по итогам сезонов.</div>
+ <div id="lclist">${listRows(cs,lim)}${cs.length>lim?`<button class="b alt" data-lcmore style="width:100%;margin-top:8px">Показать ещё (${cs.length-lim})</button>`:''}</div>`};
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='lcq'){S.lcq=e.target.value;S.lcN=40;const cs=listFiltered(),box=document.getElementById('lclist'),cnt=document.getElementById('lcn');if(box)box.innerHTML=listRows(cs,40)+(cs.length>40?`<button class="b alt" data-lcmore style="width:100%;margin-top:8px">Показать ещё (${cs.length-40})</button>`:'');if(cnt)cnt.textContent=cs.length}});
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='lcsel'){S.lct=0;S.lcN=40}},true);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lct],[data-lcmore]');if(!t)return;if(t.dataset.lct!==undefined){S.lct=+t.dataset.lct;S.lcN=40}else S.lcN=(S.lcN||40)+60;render()});
 
 /* ================= ПЕРЕГОВОРЫ ================= */
 let N=null,raf=0;
