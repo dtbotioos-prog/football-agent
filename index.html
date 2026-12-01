@@ -1951,7 +1951,7 @@ const ACL=()=>CL.filter(c=>S.cd[c.n][0]!=='X');
 const divName=c=>CTY[c.cty].n+' · '+(CTY[c.cty].d[tier(c)-1]||'низшая лига');
 const fin=c=>CTY[c.cty].fin[tier(c)-1]??.25;
 const clubLv=c=>55+(crep(c)-55)*.75;
-const clubCap=c=>10**(3.6+(crep(c)-55)*.047)*fin(c)*capMul(c);
+const clubCap=c=>Math.min(10**(3.6+(crep(c)-55)*.047)*fin(c)*capMul(c),typeof wageCeil==='function'?wageCeil(c):1e9);
 const wageFor=o=>10**(3.48+(o-60)*.068);
 const OV=p=>Math.round(p.o);
 const stars=r=>'★'.repeat(clamp(Math.round((r-48)/9),0,5))+'☆'.repeat(5-clamp(Math.round((r-48)/9),0,5));
@@ -2326,7 +2326,7 @@ function winEndAbs(){const w=S.week;return S.year*46+(w<=5?5:w<=24?24:51)}
 function say(p,t,opts,k){p.msgs=p.msgs||[];p.msgs.push({who:'them',t,y:S.year,w:S.week});if(opts&&opts.length){p.pend={k,opts:opts.filter(Boolean)};p.pendClub=p.club}p.unread=1;if(p.msgs.length>60)p.msgs.shift()}
 function me(p,t){p.msgs.push({who:'me',t,y:S.year,w:S.week})}
 function sysm(p,t){p.msgs.push({who:'sys',t,y:S.year,w:S.week})}
-const unreadN=()=>S.clients.filter(p=>p.unread||p.pend).length;
+const unreadN=()=>S.clients.filter(p=>p.unread).length;
 function chatter(p,avg){if(p.pend||absW()<(p.cool||0))return;const k=p.contract,c=CLUB[p.club];let hit=1;
  if(p.trust<30&&!p.askedTrust){p.askedTrust=1;say(p,'Честно говоря, я подумываю сменить агента. Ты мало для меня делаешь.',[['Снижу свой процент на 1%','cut'],['Дай время, докажу делом','prove']],'trust')}
  else if(playComplaint(p))say(p,`За последние ${(p.pt||[]).length} матчей я сыграл только ${(p.pt||[]).filter(x=>x).length}. `+pick(['Так я потеряю годы. Найди мне новый клуб!','Тренер на меня не рассчитывает. Мне нужна смена обстановки.']),[['Найду тебе новый клуб','find'],p.age<=23?['Организую аренду','loan']:null,['Потерпи, поговорю с тренером','wait']],'play');
@@ -4217,7 +4217,7 @@ function attn(){if(!S)return[];const L=[];const P=(p,ic,t,go,pr)=>L.push({ic,t,g
  S.clients.forEach(p=>{const k=p.pend&&p.pend.k;
   if(k==='rv')P(p,'⚠️',`${p.name}: конкуренты переманивают`,`thread:${p.id}`,0);
   else if(k==='in')P(p,'🏥',`${p.name}: выбрать клинику`,`thread:${p.id}`,0);
-  else if(p.pend||p.unread)P(p,'💬',`${p.name} ждёт ответа`,`thread:${p.id}`,1);
+  else if(p.unread)P(p,'💬',`${p.name}: новое сообщение${p.pend?' — ждёт ответа':''}`,`thread:${p.id}`,1);
   if(p.pre)P(p,'✍️',`${p.name}: продление — нужно решение`,`open:${p.id}`,1);
   if(!p.club)P(p,'🆓',`${p.name} без клуба`,`open:${p.id}`,2);
   else if(p.contract&&p.contract.years<=1&&!p.pre)P(p,'⏳',`${p.name}: контракт истекает`,`open:${p.id}`,3);
@@ -4758,6 +4758,41 @@ const OF_CLUB=['Уровень клуба','Еврокубки','Бюджет к
  ${tiles.length?`<div class="oft">${tiles.join('')}</div>`:''}${club.length?`<div class="ofcl mut">${club.join(' · ')}</div>`:''}${rest?`<div class="kv" style="margin-top:6px">${rest}</div>`:''}`;
  kv.replaceWith(nw);const ofs=d.querySelector('.ofs');if(ofs){const n=(ofs.querySelectorAll('.stabr').length||1)-1;const det=document.createElement('details');det.className='ofd';det.innerHTML=`<summary>📊 Статистика по сезонам (${n})</summary>`;ofs.querySelector('.mut')?.remove();ofs.replaceWith(det);det.appendChild(ofs)}
  return d.innerHTML}catch(e){return h}}}
+
+/* ================= v42: ПРОЧИТАННЫЕ СООБЩЕНИЯ, ЗАПРЕТ ПРЕДЛОЖЕНИЙ ПОСЛЕ ПЕРЕХОДА, РЕАЛИСТИЧНЫЕ ПОТОЛКИ ================= */
+// --- 1. Сообщение прочитано после одного просмотра: открыли чат — отметка снимается.
+//        Неотвеченные вопросы остаются в списке с пометкой «ждёт ответа», но не считаются непрочитанными.
+{const _ot=openThread;openThread=function(id){const r=_ot(id);const p=S.clients.find(x=>x.id===id);if(p){p.unread=0;p.seenW=absW()}return r}}
+{const _dt3=drawThread;drawThread=function(t){_dt3(t);if(TH){TH.unread=0}}}
+
+// --- 2. После перехода в новый клуб 1,5 года (69 недель) никаких предложений по игроку — даже с отступными.
+const MOVE_LOCK_W=69;
+function setMoveLock(p){p.lockW=Math.max(p.lockW||0,absW()+MOVE_LOCK_W);p.lockWhy='переход';S.offers=S.offers.filter(o=>!(o.pid===p.id&&(o.type==='transfer'||o.type==='loan')));if(S.dq)S.dq=S.dq.filter(x=>!(x.k==='o'&&x.o.pid===p.id))}
+{const _cm2=careerMove;careerMove=function(p,type,from,to,x={}){const r=_cm2(p,type,from,to,x);try{if(to&&from!==to&&['transfer','free','buy'].includes(type))setMoveLock(p)}catch(e){}return r}}
+// на всякий случай: никаких трансферных/арендных предложений в период запрета, кто бы их ни создавал
+{const _mk3=mkOffer;mkOffer=function(p,c,type,...a){if((type==='transfer'||type==='loan')&&p&&(p.lockW||0)>absW())return;return _mk3(p,c,type,...a)}}
+function lockLeft(p){const w=(p.lockW||0)-absW();if(w<=0)return'';const m=Math.round(w/46*12);return m>=12?`${Math.floor(m/12)} г. ${m%12?m%12+' мес.':''}`.trim():`${Math.max(1,m)} мес.`}
+// показываем в карточке игрока
+{const _op2=openPlayer;openPlayer=function(id,...a){_op2(id,...a);const p=S.clients.find(x=>x.id===id);if(!p||!((p.lockW||0)>absW())||p.lockWhy!=='переход')return;const box=document.querySelector('#sheet .card .kv');if(box)box.insertAdjacentHTML('beforeend',`<span>Новые предложения</span><b style="white-space:normal;color:var(--mut,#9aa3b8)">не раньше чем через ${lockLeft(p)} — недавно перешёл</b>`)}}
+// и в справке чата
+{const _cx2=chatCtx;chatCtx=function(p){const h=_cx2(p);return(p.lockW||0)>absW()&&p.lockWhy==='переход'?h.replace(/<\/div>$/,`<div class="mut">🔒 Клубы не будут делать предложений ещё ${lockLeft(p)}: игрок недавно сменил клуб.</div></div>`):h}}
+
+// --- 3. Реалистичные потолки
+// стоимость: зависит от лиги и имеет «потолок» рынка (рекорды ~ $200–250 млн)
+function lgValF(c){const f=fin(c);return clamp(.55+.45*Math.sqrt(f),.55,1.05)}
+{const _v3=value;value=function(p){let v=_v3(p);if(!v||!p.club)return v;const c=CLUB[p.club];if(c)v*=lgValF(c);if(v>120e6)v=120e6+(v-120e6)*.35;v=Math.min(v,240e6);return Math.round(v/1e4)*1e4}}
+// трансферный бюджет клуба: не больше, чем реально тратят клубы такого уровня
+function tbCap(c){const lv=clubLv(c);const base=260e6*Math.pow(clamp((lv-48)/37,0,1.1),2.6);const F=cfOf(c);return Math.max(.3e6,base*(F.own==='rich'?1.6:1))}
+{const _bo=budgetOf;budgetOf=function(c){return Math.min(_bo(c),tbCap(c))}}
+// сумма трансфера: не выше 1,45× стоимости (кроме выкупа по отступным) и не выше мирового потолка
+{const _of=offerFee;offerFee=function(p,c,note,boost){const r=_of(p,c,note,boost);if(!r)return r;if(!r.clause){const cap=Math.min(rf(value(p)*1.45*(1+.08*(boost||0))),250e6);if(r.fee>cap)r.fee=cap}else if(r.fee>300e6)return null;return r}}
+// зарплаты: потолки по уровню лиги и клуба (в неделю)
+function wageCeil(c){const lv=clubLv(c),f=fin(c);const top=c.cty==='KSA'||c.cty==='QAT'||c.cty==='UAE'?900e3:520e3;return Math.max(800,top*Math.pow(clamp((lv-45)/42,0,1.05),3.2)*Math.min(1.1,.35+.65*Math.sqrt(f/1.4)))}
+{const _ew=estWage;estWage=function(p,c){const cur=p.contract?p.contract.wage:p.prevWage;let w=_ew(p,c);const ceil=wageCeil(c);
+ // переход в клуб скромнее: зарплата может быть ниже текущей (как в жизни), но не выше потолка клуба
+ w=Math.min(w,ceil);return Math.round(w/100)*100}}
+// клуб не делает предложение, если не тянет зарплату игрока (меньше 55% его текущей)
+{const _mk4=mkOffer;mkOffer=function(p,c,type,...a){if(type==='transfer'&&p&&p.contract&&c&&wageCeil(c)<p.contract.wage*.55)return;return _mk4(p,c,type,...a)}}
 
 /* ================= ПЕРЕГОВОРЫ ================= */
 let N=null,raf=0;
